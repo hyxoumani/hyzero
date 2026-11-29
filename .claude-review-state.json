@@ -1,0 +1,6 @@
+{
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_at": "2026-11-29",
+  "scope": "branch claude/modest-rubin-7b4mg2 up to HEAD",
+  "note": "Updated by the scheduled code-review routine. Each run reviews commits between last_reviewed_sha..HEAD and updates this file."
+}
