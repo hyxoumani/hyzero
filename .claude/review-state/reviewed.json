@@ -1,0 +1,58 @@
+{
+  "last_reviewed_head": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_at": "2026-12-02",
+  "branch": "claude/modest-rubin-x2fex4",
+  "reviews": [
+    {
+      "head": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+      "date": "2026-12-02",
+      "scope_commit_range": "7b53e5d^..bde4f9b",
+      "scope_label": "elo-promotion feature",
+      "files": [
+        "docs/plans/elo-promotion/plan.md",
+        "docs/plans/elo-promotion/research.md",
+        "docs/wiki/elo-ladder-eval.md",
+        "src/selfplay/elo.rs",
+        "src/selfplay/pool.rs",
+        "src/selfplay/evaluation.rs",
+        "src/selfplay/champion.rs",
+        "src/selfplay/inference.rs",
+        "src/bin/selfplay.rs",
+        "scripts/run_baseline.sh"
+      ],
+      "findings": [
+        {
+          "severity": "confirmed",
+          "anchor": "src/selfplay/pool.rs:33 + src/selfplay/evaluation.rs:247-281",
+          "summary": "Pool excludes champion_version, so after the 1st promotion the only archive on disk is filtered out; Elo gate stays unreachable until a 2nd promotion. Docs/wiki claim 'once best_v001.pt exists gating switches to Elo' is off by one promotion."
+        },
+        {
+          "severity": "confirmed",
+          "anchor": "src/selfplay/evaluation.rs:270-308, 103/134/144-150; src/bin/selfplay.rs:529; src/selfplay/champion.rs:78-83",
+          "summary": "After any promotion, ChampionStore swaps champion Arc to the challenger's ChannelEvaluator; next cycle plays challenger-vs-itself, win_rate~=0.5<0.55, no further promotion. champion_backend handle stored but never read in run()."
+        },
+        {
+          "severity": "confirmed",
+          "anchor": "src/selfplay/evaluation.rs:422-428, 460-466",
+          "summary": "PGN Event 'Eval Cycle N Game X' written K times per cycle (once per opponent) inside the pool loop; downstream PGN consumers keyed on Event collide."
+        },
+        {
+          "severity": "plausible",
+          "anchor": "scripts/run_baseline.sh:236, 251",
+          "summary": "Composite score uses hardcoded (candidate_elo-1500)*WEIGHT but opponent_initial_elo is configurable via HYZERO_OPPONENT_INITIAL_ELO; non-default values produce a misleading Elo delta."
+        },
+        {
+          "severity": "plausible",
+          "anchor": "src/selfplay/evaluation.rs:341-376",
+          "summary": "'Pool non-empty but opponent handle unset' fallback silently continues past the promotion gate and skips total_games_since_last_promotion updates; dead in prod but silent failure if ever hit."
+        }
+      ],
+      "clean": [
+        "src/selfplay/elo.rs (expected_score, update_rating formulas)",
+        "src/selfplay/pool.rs filename parsing + sort/truncate in isolation",
+        "env-var plumbing in run_config_from_env",
+        "win_rate sign conventions for Black-side outcomes"
+      ]
+    }
+  ]
+}
