@@ -1,0 +1,13 @@
+{
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "reviews": [
+    {
+      "timestamp_utc": "2026-12-04T16:17:01Z",
+      "range": "origin/main..HEAD",
+      "commits_reviewed": 0,
+      "findings_count": 0,
+      "important_count": 0,
+      "note": "Initial tracker creation; HEAD equal to origin/main, no commits to review."
+    }
+  ]
+}
