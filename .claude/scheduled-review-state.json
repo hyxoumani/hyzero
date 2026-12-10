@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "description": "State for the scheduled bug-review task. Next firing: diff from last_reviewed_sha..HEAD.",
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_at": "2026-12-10",
+  "reviews": [
+    {
+      "sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+      "date": "2026-12-10",
+      "range_start": "7b53e5d",
+      "scope": "elo-promotion feature series (elo math, pool enumeration, per-opponent eval ladder, env wiring, baseline score extraction, cargo fmt)",
+      "files_reviewed": [
+        "src/selfplay/elo.rs",
+        "src/selfplay/pool.rs",
+        "src/selfplay/evaluation.rs",
+        "src/selfplay/selfplay.rs",
+        "scripts/run_baseline.sh"
+      ],
+      "lines_of_diff": 1100,
+      "bugs_found": 0,
+      "summary": "No bugs. Elo math standard-formula, no div-zero. Pool enumeration mirrors existing parser, handles empty/malformed. Sign convention consistent (challenger_perspective inversion when Black). Promotion gate branches mutually exclusive on pool.is_empty(). Zero-games denominator guarded. Opponent load_weights serial within eval task; GIL serializes residual contention. Env parse graceful on malformed/unset. Baseline awk falls back to 1500.0.",
+      "nits_not_filed": [
+        "bootstrap candidate_elo logged as 1500 (intentional)",
+        "write_pgn_game reuses game_num across pool opponents (log confusion, no corruption)",
+        "blocking Mutex::lock inside Python::attach stalls tokio worker briefly (no deadlock)"
+      ]
+    }
+  ]
+}
