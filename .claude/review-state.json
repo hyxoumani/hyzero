@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_branch": "claude/modest-rubin-r6o0ng",
+  "reviews": [
+    {
+      "fired_at": "2026-12-12T16:15:00Z",
+      "range": "68b29ef..bde4f9b",
+      "window": "elo-promotion feature stack + follow-ups",
+      "scope": "bugs",
+      "findings": 0,
+      "notes": "Verified elo math (FIDE formula), pool enumeration edge cases, mutex+GIL ordering in opponent inference handle, awk candidate_elo extraction gating, cycle counter consistency across bootstrap/Elo/pool-empty branches, sign conventions in both challenger-White and challenger-Black game loops. Non-bug nits noted (PGN game_num collision cosmetic, docstring wording, pre-existing unwrap_or parse-error swallow) — intentionally not flagged."
+    }
+  ]
+}
