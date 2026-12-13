@@ -1,0 +1,14 @@
+{
+  "last_reviewed_at": "2026-12-13T16:15:00Z",
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "reviewed_ranges": [
+    {
+      "date": "2026-12-13",
+      "range": "7b53e5d^..924f6be",
+      "extras": ["aff97fb", "7b5dd87"],
+      "focus": "elo-promotion feature + cosine LR + entropy regularization",
+      "findings_file": ".claude/reviews/2026-12-13-elo-promotion.md",
+      "severity_counts": { "bug": 2, "hazard": 3, "missing_test": 2, "note": 1 }
+    }
+  ]
+}
