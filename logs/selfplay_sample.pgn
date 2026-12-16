@@ -64,3 +64,36 @@ e1d2 138. e6d5 d1e3 139. d5a2 b6b7 140. h1h2 b7c8 141. a2c4 d2e1q 142. c4b3
 e3g2 143. h2g2 c8b8 144. b3f7 e1g3 145. f7d5 g3f2 146. g2h1 b8a7 147. d5b7 a7b8
 148. h1g2 f2b6 149. b7f3 b6c7 150. g2f2 c7h2 1/2-1/2
 
+[Event "Selfplay model_v1"]
+[White "selfplay_white"]
+[Black "selfplay_black"]
+[Result "1/2-1/2"]
+
+1. f2f3 g7g6 2. e1f2 h7h5 3. e2e3 e7e6 4. f1b5 b7b6 5. g2g4 h5g4 6. f2g2 g8h6
+7. e3e4 a7a6 8. h2h3 h6f5 9. g2f2 h8h6 10. a2a3 g4h3 11. d1e2 f5e3 12. e4e5
+b8c6 13. g1h3 e3c2 14. h1e1 c2b4 15. e1d1 c6d4 16. d1h1 b4c2 17. e2d3 e8e7 18. h1f1
+h6h8 19. f1h1 h8h6 20. h3g5 a6a5 21. d3c4 f8g7 22. d2d3 g7f6 23. c1e3 d7d5 24. c4c6
+e7f8 25. h1e1 f6h8 26. c6c2 a8a6 27. e3c1 f8e7 28. c2d1 d4c6 29. b5c6 a6a7 30. c1e3
+h6h5 31. b2b3 c8d7 32. e3f4 a7a8 33. f2g2 e7f8 34. g5e4 d7e8 35. c6a8 d8d6 36. f4e3
+h8g7 37. e4g5 d6c5 38. g5h7 f8e7 39. h7g5 b6b5 40. g5h7 e8c6 41. a3a4 b5a4 42. d3d4
+c5a3 43. a1a2 h5h1 44. a2a3 h1h6 45. e1e2 c6b5 46. g2g1 b5c6 47. e3g5 e7d7 48. g5h6
+g7e5 49. d1f1 f7f6 50. h7g5 d7d6 51. b1c3 e5d4 52. e2e3 f6f5 53. c3a4 d4h8 54. e3e4
+d5e4 55. f1d3 h8d4 56. g1h1 c6d5 57. h6g7 d4g1 58. d3c4 d5b7 59. c4b5 g1c5 60. a4c3
+b7d5 61. b5b8 e6e5 62. a3a2 d5c4 63. b8f8 d6d7 64. f8e7 d7c8 65. a2e2 c8b8 66. c3a4
+c5e7 67. e2h2 c4g8 68. a8d5 e7f8 69. h2h6 c7c6 70. g7e5 b8b7 71. d5g8 f8h6 72. a4b6
+b7a6 73. b6d5 c6c5 74. e5b8 h6g7 75. g5f7 a5a4 76. f7h8q g7h8 77. b8h2 a6a7
+78. g8h7 a7b7 79. h7g6 e4f3 80. h2c7 b7c6 81. c7b6 c6b5 82. d5f4 c5c4 83. b6c7
+h8e5 84. f4h3 e5h2 85. g6h5 h2g3 86. h3f2 g3h4 87. c7h2 b5c6 88. h5g6 h4f2 89. h2g1
+f2h4 90. g6f5 c6b5 91. g1a7 b5a5 92. a7b8q a5a6 93. f5c2 a6b7 94. b8h2 b7a6
+95. h1g1 a6a5 96. c2b1 a5b4 97. h2e5 c4b3 98. e5b8 b4c5 99. b8h2 h4f6 100. b1h7
+c5b4 101. h7b1 b4a5 102. h2d6 a5b5 103. b1f5 f6g5 104. d6f8 b3b2 105. g1h1 b2b1q
+106. h1h2 b1b4 107. f5e6 g5h4 108. f8c5 b4c3 109. c5e7 c3d2 110. h2h1 d2a5 111. e6g4
+a5c3 112. g4h3 h4e7 113. h3g2 e7f8 114. h1h2 c3b3 115. h2g3 b3d1 116. g3g4 f8e7
+117. g2h1 e7g5 118. g4h3 d1c1 119. h3h2 g5h4 120. h1f3 b5c4 121. f3g4 h4e7 122. g4d1
+c4c3 123. h2g3 c1f4 124. g3g2 e7b4 125. d1f3 c3d3 126. g2g1 b4d2 127. f3b7 a4a3
+128. b7h1 f4c7 129. g1f2 c7c6 130. f2g1 c6a8 131. g1h2 d2e3 132. h1f3 e3c1 133. h2g1
+c1b2 134. f3e2 d3c3 135. e2h5 a8c8 136. g1g2 c8g4 137. g2h1 g4g5 138. h5f3 c3b3
+139. f3e2 b3a2 140. h1h2 b2c1q 141. h2h3 g5h5 142. h3g2 a2b3 143. e2a6 h5h8
+144. g2f3 b3b2 145. a6b7 b2c2 146. b7c8q h8e5 147. c8h3 a3a2 148. h3e6 c2c3
+149. e6c8 a2a1q 150. c8a6 a1a4 1/2-1/2
+
