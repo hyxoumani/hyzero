@@ -1,0 +1,5 @@
+{
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_at": "2026-12-17T16:15:00Z",
+  "notes": "Scheduled task 'claude code review'. Records the commit SHA most recently reviewed so each firing diffs only new commits past it. Update last_reviewed_sha to HEAD after each successful review run."
+}
