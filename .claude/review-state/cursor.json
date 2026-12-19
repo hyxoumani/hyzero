@@ -1,0 +1,7 @@
+{
+  "reviewed_head": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "reviewed_head_short": "bde4f9b",
+  "last_review_utc": "2026-12-19T16:24Z",
+  "last_outcome": "no_bugs",
+  "notes": "Scheduled 'claude code review' task. On next run, review commits in `bde4f9be00d1c59b648a4f3c8e59d63c9121d99c..HEAD`; if empty, skip and leave cursor untouched."
+}
