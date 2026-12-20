@@ -2198,3 +2198,733 @@ d1e1 134. c3c2 e1h1 135. c2c3 f5f6 136. c3d4 g2e4 137. d4c5 e4a8 138. c5d4 h1h3
 b3d5 145. a5b6 f6f5 146. b6c7 d5e4 147. c7b8q c6d7 148. b8c7 f5e5 149. c7d8q
 g5h4 150. d8d7 e5b5 1/2-1/2
 
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v11"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. f2f4 e7e6 2. g2g4 d8g5 3. d2d3 g5d5 4. c2c3 b8c6 5. g1f3 f7f6 6. d1a4 c6a5
+7. a4a5 b7b5 8. a5a6 d5c5 9. b2b4 c5d5 10. a6c6 e6e5 11. f4f5 d5d3 12. c6c7
+f8b4 13. c1a3 c8a6 14. e2e3 d3e3 15. e1d1 a6b7 16. c7e5 e3e5 17. f3g1 b7h1 18. g1h3
+b4d6 19. c3c4 e5f4 20. b1c3 f4e5 21. f1g2 a7a5 22. c4c5 e5f5 23. c3b1 g8e7 24. g2d5
+f5g4 25. d1d2 e7g6 26. h3g5 g4e4 27. d5c6 e4e6 28. h2h4 e8d8 29. d2d1 e6d5 30. d1c1
+d6h2 31. c6b7 g6e5 32. c5c6 a8a6 33. g5f7 d5f7 34. b7a8q g7g5 35. a3b4 d7d6
+36. b4d2 f7e6 37. d2e1 d8e7 38. e1d2 a6a7 39. d2c3 a7b7 40. c3d2 e6h3 41. d2f4
+h7h5 42. c1d2 g5g4 43. c6c7 h3g3 44. d2c1 h8f8 45. f4d2 e7e8 46. a2a4 b7b8 47. a8c6
+e5d7 48. c6g2 b8a8 49. d2f4 h2g1q 50. g2f3 g3h4 51. c7c8q e8f7 52. b1c3 a8c8
+53. f3c6 g1a7 54. c3b5 d7b8 55. a1a2 h4h2 56. f4e3 f8e8 57. c1b1 h2h4 58. a2e2
+f7e7 59. c6g2 h4h3 60. g2a8 c8c5 61. e3g1 e7f8 62. a8c6 e8e5 63. g1h2 e5e8 64. b5d6
+c5c3 65. h2f4 a7c5 66. e2g2 c5d6 67. c6d7 h3h4 68. b1a2 c3d3 69. g2g1 f8f7 70. f4d2
+h4h3 71. d7b5 d3d5 72. a2b2 d5d3 73. g1e1 h1b7 74. d2h6 b7a8 75. e1d1 e8d8 76. b5e8
+f7e6 77. h6g5 d3d5 78. b2c2 e6e5 79. d1c1 h3d3 80. c2b2 g4g3 81. e8f7 d3h7 82. c1c7
+h7f7 83. c7f7 d6c7 84. b2c3 e5e4 85. g5e3 d8g8 86. f7e7 e4f5 87. e3b6 d5e5 88. e7f7
+g8c8 89. c3d4 b8c6 90. d4c4 f5f4 91. b6c5 f4g5 92. c4c3 g5f5 93. c3c2 f5e4 94. f7g7
+c6e7 95. c5f2 e5d5 96. c2b1 g3g2 97. g7e7 e4d3 98. f2g3 f6f5 99. e7g7 c7d8 100. g3h4
+c8c7 101. g7g4 c7e7 102. b1c1 g2g1n 103. g4g1 d3e2 104. g1g3 d5d6 105. g3g8
+e7e6 106. h4g3 e6e7 107. c1b2 e7f7 108. b2a3 f7e7 109. g3d6 e7h7 110. g8f8 h7b7
+111. d6c5 e2f3 112. f8f5 f3e4 113. f5e5 e4f4 114. a3a2 b7b2 115. a2a1 b2b3 116. e5e4
+f4e4 117. c5b4 b3g3 118. a1b2 a5b4 119. b2a2 g3g6 120. a2b2 d8c7 121. b2a1 c7b8
+122. a4a5 b8h2 123. a1a2 g6g8 124. a2b3 g8h8 125. b3a4 h8b8 126. a5a6 a8d5 127. a4a5
+e4f3 128. a5a4 b8a8 129. a4b5 h2g1q 130. b5a5 d5e4 131. a5a4 e4g6 132. a4b5
+g1c5 133. b5a4 c5b6 134. a4b3 f3e2 135. b3a2 b6a7 136. a2b3 a7c5 137. b3b2 g6e8
+138. b2a2 e8c6 139. a2b3 c6h1 140. b3a2 c5e7 141. a6a7 h1f3 142. a2a1 a8b8 143. a7a8b
+e2d1q 144. a8f3 d1c1 145. f3c6 c1c2 146. c6h1 b8b7 147. a1a2 b7c7 148. h1c6
+e7d8 149. c6a4 c2c3 150. a4d1 c7f7 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v11"]
+[Result "1/2-1/2"]
+
+1. b2b4 d7d6 2. c2c3 b7b6 3. h2h3 c8e6 4. g1f3 g7g5 5. d1a4 b8c6 6. a4a3 e6d7
+7. c1b2 d7f5 8. a3a4 f5c2 9. b2c1 c2d3 10. a4a5 d6d5 11. a2a3 b6b5 12. h1g1
+c6b4 13. a5a4 a7a6 14. f3d4 e8d7 15. e2e4 d8b8 16. a4a6 d3b1 17. d4e6 h7h6 18. f1c4
+b8a7 19. a6a5 b4a6 20. a1b1 d7c8 21. c4b5 h6h5 22. e6c7 a7c5 23. f2f3 g5g4 24. a5a4
+c5c4 25. b1b2 c8c7 26. e4e5 a8d8 27. e5e6 c4f4 28. e1f1 f4d4 29. b2a2 d8d7 30. a2b2
+h8h6 31. h3g4 c7d6 32. a4a5 d4c4 33. f1e1 d7c7 34. d2d3 f7f5 35. b5a6 c7c6 36. g2g3
+c4a6 37. a5b4 d6c7 38. b2g2 c6c4 39. b4b6 c7c8 40. g2d2 h6g6 41. d2h2 g6e6 42. e1d1
+e6b6 43. h2g2 b6b5 44. c1h6 c4f4 45. g2a2 b5a5 46. g1f1 a6b6 47. a2a1 f4a4 48. h6f4
+b6b4 49. g4f5 b4b1 50. a1b1 a4a3 51. b1b5 a5a6 52. f1g1 f8h6 53. g1h1 a3a4 54. b5b8
+c8d7 55. d1c1 a6a8 56. b8d8 a8d8 57. c1c2 a4e4 58. c2c1 e7e6 59. h1h5 g8f6 60. c3c4
+h6f4 61. c1d1 f4g3 62. c4d5 e4d4 63. f3f4 f6g8 64. h5h3 d4a4 65. d5d6 e6f5 66. h3h1
+a4a3 67. h1h2 g3e1 68. d1c2 d7e6 69. h2h5 e1b4 70. h5f5 a3a8 71. f5f7 a8a6 72. f7d7
+a6a8 73. d7h7 a8a2 74. c2b3 g8e7 75. d3d4 a2g2 76. d4d5 e6f5 77. h7h5 g2g5 78. b3c4
+b4a3 79. h5h8 d8a8 80. c4c3 a8a6 81. h8h4 g5g3 82. c3c4 g3g5 83. f4g5 f5g6 84. c4b3
+e7d5 85. h4f4 a6a4 86. f4b4 d5b6 87. b4d4 b6d7 88. d4d2 d7e5 89. b3a2 a4f4 90. d6d7
+a3c5 91. a2b1 g6g5 92. d7d8b c5e7 93. b1c1 e5g6 94. d2d7 g5h6 95. d8c7 g6e5
+96. c1d2 h6h7 97. d7e7 h7g6 98. d2d1 f4c4 99. e7h7 c4e4 100. h7d7 e5g4 101. d1c2
+g4e5 102. c2d2 e4g4 103. d2e3 g6h5 104. e3d2 e5f3 105. d2e2 f3h2 106. d7d8q
+g4g6 107. d8f8 g6e6 108. e2f2 e6e7 109. f8h8 h5g5 110. h8h7 e7e6 111. h7h8q
+g5f6 112. h8h6 f6g7 113. c7f4 e6e5 114. f4c1 e5c5 115. c1a3 c5e5 116. h6f6 e5e2
+117. f2g1 h2g4 118. f6f4 e2h2 119. g1f1 h2b2 120. f4f2 g4f2 121. a3e7 f2d3 122. e7c5
+b2b3 123. c5f2 b3b7 124. f2d4 g7h6 125. f1g2 b7b1 126. d4a1 b1f1 127. a1h8 f1f3
+128. g2g1 f3h3 129. h8a1 h6h5 130. a1b2 d3c5 131. g1f2 h3c3 132. f2e1 h5h6 133. e1e2
+h6h5 134. b2c1 c5d7 135. e2e1 h5g6 136. e1d1 c3c5 137. c1b2 c5c4 138. b2a1 c4c3
+139. a1c3 g6h5 140. d1c2 h5g4 141. c3e5 g4h3 142. c2c3 h3g4 143. e5b8 g4g5 144. c3b2
+g5h5 145. b8g3 d7c5 146. g3h2 h5g5 147. h2f4 g5h4 148. f4b8 c5a6 149. b8c7 a6b8
+150. c7d8q h4h5 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v7"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. b2b3 f7f6 2. a2a4 b7b5 3. g2g4 c7c5 4. b1c3 b8c6 5. c3d5 c6b8 6. d5e7 c5c4
+7. a4a5 b8a6 8. a1a2 a8b8 9. b3c4 g7g5 10. e7f5 f8b4 11. h2h3 d8a5 12. a2a5
+g8h6 13. f5h4 b4f8 14. h4f3 f8e7 15. f3h2 a6c7 16. f1g2 c7d5 17. a5a7 e8g8 18. g2f1
+f8e8 19. a7b7 d5b6 20. d2d3 b6a4 21. d3d4 e7b4 22. d1d2 b4d6 23. c4c5 h6f7 24. d2f4
+a4c5 25. e1d1 c5a6 26. h2f3 f7d8 27. c1a3 d6c5 28. e2e4 c5b6 29. a3f8 e8e5 30. f3e1
+b6c5 31. f8g7 a6b4 32. f4g3 g8f7 33. d1c1 b4c2 34. g7f6 e5f5 35. g1e2 h7h6 36. g3e3
+h6h5 37. e3a3 f7f6 38. e4f5 f6g7 39. e2f4 c2e1q 40. f1d3 e1f3 41. b7b5 g5f4
+42. a3a8 d7d5 43. a8a3 h5g4 44. a3a1 c8a6 45. a1b1 g7f8 46. b1c2 c5e7 47. c2c5
+f8g8 48. b5b7 g8f7 49. b7d7 b8b4 50. c5d5 f7e8 51. d5e5 f3e5 52. d3e4 a6c8 53. c1c2
+g4h3 54. d7d6 e8f7 55. d6c6 b4a4 56. c2b1 e5c4 57. f5f6 c4a5 58. e4g2 c8f5 59. b1b2
+f5g4 60. c6a6 a4a3 61. g2f3 a3e3 62. f3g2 d8c6 63. a6a8 g4d1 64. g2c6 d1c2 65. a8b8
+e3b3 66. b2c2 e7f6 67. b8a8 h3h2 68. c6g2 b3e3 69. c2b2 f6d8 70. b2a2 e3h3 71. a8a7
+d8e7 72. h1g1 f7g7 73. g1d1 a5b7 74. g2d5 h3h4 75. d5f3 g7h8 76. f3b7 h4h6 77. a7a4
+h2h1n 78. a4a3 h1g3 79. a3g3 e7g5 80. f2f3 h6h5 81. b7c8q h8g8 82. c8h3 h5h8
+83. a2b3 h8h4 84. d1a1 h4h6 85. a1c1 g8f7 86. h3f5 h6h1 87. c1b1 h1h8 88. f5d7
+f7f6 89. g3h3 h8h6 90. b1f1 f6e7 91. d7c6 e7e6 92. c6a8 h6g6 93. b3c2 g6g8 94. h3h7
+g5h6 95. a8b7 g8h8 96. b7d5 e6f6 97. c2d2 h8a8 98. d5g8 a8d8 99. g8b3 d8d6 100. h7b7
+f6g6 101. b7h7 g6f6 102. f1c1 f6g5 103. d2d1 g5f6 104. c1c5 d6d7 105. h7h6 f6g7
+106. h6h8 d7d8 107. c5g5 g7h8 108. b3c2 d8d5 109. g5g3 d5a5 110. g3g1 a5d5 111. g1g3
+d5b5 112. d4d5 b5b7 113. d1e1 b7b4 114. d5d6 b4c4 115. g3g7 c4b4 116. c2d3 b4b7
+117. d3e4 b7f7 118. e1d2 f7g7 119. d2d1 g7g1 120. d1d2 h8g8 121. d2c2 g8h8 122. e4h7
+g1b1 123. h7e4 b1g1 124. e4b7 g1g2 125. c2c1 g2g7 126. b7c6 g7d7 127. c6a4 d7c7
+128. c1d2 c7c2 129. d2d1 c2a2 130. a4e8 a2c2 131. d1c2 h8g8 132. e8a4 g8f8 133. a4b5
+f8f7 134. b5e8 f7f6 135. e8c6 f6g7 136. c2b3 g7h6 137. b3a3 h6g7 138. c6e8 g7g8
+139. a3b3 g8h8 140. b3a4 h8g8 141. e8d7 g8f8 142. d7e8q f8g7 143. e8b5 g7h8
+144. b5c4 h8h7 145. c4e2 h7g6 146. a4a3 g6h6 147. a3b2 h6h5 148. b2b3 h5h6 149. e2c4
+h6g6 150. c4a6 g6h6 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v1"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. b1c3 e7e5 2. g1h3 g7g5 3. e2e3 a7a6 4. f1e2 h7h6 5. e3e4 b7b5 6. h3g1 e8e7
+7. a2a4 f7f6 8. e2f1 g5g4 9. g1h3 e7f7 10. d2d4 f8c5 11. d4d5 f6f5 12. f2f3
+c5d6 13. h3g5 f7e8 14. d1d3 h6g5 15. d3e3 h8h6 16. e1e2 a8a7 17. c3b1 e8f8 18. c2c4
+h6h4 19. f3g4 b5a4 20. b1c3 g8h6 21. e3d2 d6b4 22. e2e3 f5e4 23. c3b5 h4h3 24. e3f2
+b4e7 25. d2d3 a7a8 26. d5d6 h3h2 27. d6e7 f8g7 28. f2g3 h2h3 29. g3f2 g7h7 30. h1h2
+h3e3 31. f2g1 a8a7 32. b5a7 a6a5 33. e7e8q c7c6 34. g1f2 d7d5 35. e8g8 h7g8
+36. a1a3 g8f7 37. d3e3 f7e6 38. f2g1 b8a6 39. e3f2 c8b7 40. f2f7 e6f7 41. a3b3
+a4b3 42. c1e3 d8h8 43. h2h4 a6c7 44. a7c6 c7b5 45. g1h1 f7g6 46. c6e7 g6f6 47. e3g1
+b5c3 48. g2g3 h8e8 49. f1e2 e8h8 50. h4h5 c3b1 51. g1b6 a5a4 52. b6c5 a4a3 53. e7f5
+h6f5 54. c4d5 f5d6 55. b2a3 e4e3 56. e2f1 d6e8 57. c5b4 b1d2 58. h1h2 e8g7 59. h5h3
+b7c8 60. f1d3 c8a6 61. d5d6 h8h7 62. d3b5 h7b1 63. b5c6 a6b5 64. b4c5 g7e8 65. h2g2
+d2f1q 66. c6f3 b1a2 67. g2g1 b5c6 68. f3e4 c6a4 69. c5b6 e8c7 70. e4g2 a2g2
+71. g1g2 f6g7 72. b6d4 a4e8 73. h3h7 g7h7 74. g2h1 c7a6 75. d4b6 h7h8 76. b6c7
+a6b4 77. a3a4 e8c6 78. h1g1 c6e8 79. g1h1 e3e2 80. h1g1 e8h5 81. g4h5 b3b2 82. c7d8q
+b2b1n 83. a4a5 b1a3 84. a5a6 f1g3 85. d8a5 b4c2 86. a5d8 c2e1q 87. h5h6 g3f5
+88. d6d7 e1c2 89. a6a7 c2e3 90. d8g5 e3c4 91. g1h2 c4b6 92. g5h4 a3c2 93. h6h7
+f5h6 94. h4f2 c2a1q 95. d7d8b b6a8 96. f2b6 e2e1b 97. b6d4 h6f5 98. d8a5 f5g3
+99. h2h3 g3h5 100. a5c3 e1c3 101. d4e5 h5g7 102. h3g3 c3a5 103. g3h4 a5e1 104. h4g4
+a8b6 105. g4f3 e1b4 106. a7a8r b6c8 107. e5c7 b4d6 108. f3e4 d6f4 109. c7b6
+g7e6 110. a8a2 f4b8 111. e4e3 a1c2 112. e3f3 c8a7 113. b6e3 c2e3 114. a2g2 b8c7
+115. g2g4 a7b5 116. g4c4 c7d8 117. c4c2 b5a3 118. c2h2 e6f4 119. h2c2 a3c2 120. f3f2
+f4h5 121. f2e2 h5f4 122. e2f3 f4h3 123. f3g3 d8b6 124. g3h2 e3g2 125. h2g3 c2e1q
+126. g3h2 b6c5 127. h2h1 h3f4 128. h1h2 c5f2 129. h2h1 g2h4 130. h1h2 h4f5 131. h2h1
+e1c2 132. h1h2 c2a1q 133. h2h1 f2c5 134. h1h2 f4d3 135. h2h1 c5a7 136. h1g2
+d3c1 137. g2h3 f5h4 138. h3h2 a7b6 139. h2h1 h4g6 140. h1h2 h8h7 141. h2h3 b6f2
+142. h3h2 c1e2 143. h2h3 e2f4 144. h3g4 f4e2 145. g4h3 f2d4 146. h3g4 d4g1 147. g4h5
+g1b6 148. h5g4 b6d8 149. g4h3 g6e7 150. h3g2 e7f5 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v7"]
+[Result "1/2-1/2"]
+
+1. b1a3 e7e5 2. g1h3 e8e7 3. h3f4 g7g6 4. a3c4 e5f4 5. c2c3 c7c5 6. h2h4 f8h6
+7. c4b6 d8e8 8. d1a4 d7d6 9. a1b1 a7a5 10. f2f3 a8a6 11. a4e4 e7f6 12. e4e7
+g8e7 13. b2b3 h8g8 14. h4h5 e7f5 15. b6d5 f6e6 16. c1b2 e8a4 17. e2e3 h6g5 18. d2d3
+a4d4 19. d5b6 g6h5 20. h1h4 d4g7 21. e1d2 f7f6 22. b6d5 g7f8 23. d5c7 e6d7 24. c7e8q
+d7e8 25. b2c1 g8g6 26. e3f4 b7b6 27. a2a3 g5h4 28. d3d4 h4g3 29. f1e2 b8d7 30. e2d3
+g3f2 31. d3c2 f5g7 32. c2e4 f8g8 33. e4f5 g6g2 34. a3a4 e8f7 35. b1a1 g8d8 36. d4c5
+f2c5 37. d2d3 g7e8 38. a1b1 f7g7 39. d3c4 h5h4 40. c1d2 g7f7 41. f5e4 d7b8 42. e4c2
+c8e6 43. c4b5 g2g6 44. b1a1 g6g4 45. c3c4 d8c7 46. c2g6 h7g6 47. d2e1 b8c6 48. e1h4
+g4f4 49. b3b4 c6e5 50. a1h1 e6c8 51. h1d1 f4e4 52. b4a5 c5f2 53. d1e1 c7d8 54. h4g5
+c8e6 55. e1e3 e5d3 56. e3e4 e6g4 57. e4e1 d8c7 58. g5f6 g4h3 59. e1e3 f2h4 60. e3e4
+h4g3 61. f6d4 d6d5 62. e4h4 c7e7 63. h4f4 f7g8 64. b5c6 h3g4 65. c4d5 e7e1 66. f4g4
+d3c1 67. d4a1 e1e6 68. d5e6 e8d6 69. g4g5 a6a7 70. f3f4 a7e7 71. g5f5 c1b3 72. a1d4
+g3h2 73. d4b6 g6f5 74. b6c5 h2f4 75. c5a3 e7b7 76. e6e7 f4h6 77. c6d5 h6g7 78. d5d6
+g7h8 79. e7e8n h8a1 80. d6c6 a1h8 81. e8d6 h8a1 82. d6b7 g8f7 83. a3d6 a1h8
+84. a5a6 h8g7 85. b7c5 b3a1 86. c5e6 f7g6 87. a4a5 g6f7 88. a6a7 f7e8 89. e6d8
+a1c2 90. d6a3 f5f4 91. c6c7 c2b4 92. a3b2 g7f8 93. b2c1 f8h6 94. c1a3 e8e7 95. c7b6
+f4f3 96. b6b7 e7d6 97. a3b4 d6e5 98. b4d6 e5f5 99. d6c5 f5e5 100. a7a8q e5f6
+101. b7a7 f6g6 102. d8e6 f3f2 103. a7b8q h6e3 104. a8c6 e3h6 105. b8a8 g6f6
+106. c6d6 h6f4 107. d6f4 f6g6 108. a5a6 f2f1q 109. f4d6 f1f3 110. a8a7 g6h6
+111. d6d3 f3f8 112. e6d4 f8f2 113. d4c2 f2g2 114. d3d5 g2g1q 115. c2d4 g1g3
+116. d5g5 h6h7 117. g5h6 h7h6 118. d4f5 h6g5 119. c5e7 g5g6 120. a7b7 g3f3 121. b7b6
+f3f5 122. b6a7 f5h3 123. e7f8q g6g5 124. f8c5 h3c3 125. c5e3 g5h5 126. e3f2
+c3c7 127. a7a8q c7h2 128. a8a7 h5g4 129. a7a8q h2h1q 130. a8a7 h1e4 131. f2b6
+e4d4 132. b6c5 g4f3 133. c5b6 d4f2 134. b6c5 f2e3 135. c5e3 f3g4 136. a7b6 g4f3
+137. e3f2 f3f2 138. b6c5 f2e3 139. c5c4 e3e4 140. a6a7 e4e5 141. a7a8n 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v1"]
+[Result "1/2-1/2"]
+
+1. d2d4 e7e5 2. d4e5 b7b6 3. c1e3 c7c6 4. e3d2 f7f5 5. d2b4 f8d6 6. b1d2 d8f6
+7. f2f3 f6e6 8. f3f4 e6c4 9. a2a4 e8f8 10. d2e4 a7a6 11. d1d4 c4a2 12. d4d3
+a2d5 13. a4a5 d5e4 14. c2c3 b6a5 15. e1d2 g7g6 16. d3b5 d6b4 17. d2d1 f8f7 18. a1a5
+e4e5 19. b5c5 h7h5 20. e2e4 e5c7 21. g1h3 c7f4 22. h1g1 f4g5 23. d1c2 g5f6 24. b2b3
+f6g7 25. c5b5 b4d6 26. a5a1 c6c5 27. a1a4 d6e5 28. b5a6 e5h2 29. a6b7 h2f4 30. b7b4
+f4g5 31. c2b1 g8f6 32. a4a7 g5e3 33. b1a1 c8a6 34. f1b5 e3h6 35. b4c5 f6e8 36. c5f2
+h6g5 37. b5c4 f7f6 38. g2g4 g5f4 39. f2d2 h5g4 40. d2e2 g7f8 41. g1d1 f8c5 42. e2d3
+g4g3 43. h3f2 c5e7 44. e4f5 g3g2 45. a7a6 f4d6 46. d3f1 g2g1q 47. d1d3 e7f8
+48. d3d5 f8g7 49. a6a7 d6f4 50. c4a6 b8c6 51. f2e4 f6f7 52. f1b1 c6a5 53. e4g3
+g1f1 54. g3e4 h8g8 55. e4d6 e8d6 56. d5e5 f1e2 57. b3b4 e2e4 58. e5d5 g7h7 59. a1a2
+e4e6 60. b1d3 e6e7 61. d3f1 e7d8 62. f1d3 h7h2 63. d3d2 d6f5 64. a6c8 a5b3 65. c8b7
+f5d4 66. b4b5 d8h4 67. d2e2 f4g5 68. e2g2 g8h8 69. d5e5 f7g8 70. e5e3 a8b8 71. e3f3
+h4h6 72. a7a8q h2h3 73. g2b2 b8c8 74. f3g3 g5d8 75. a8a6 d4f3 76. b2a1 h3f1
+77. a6a4 g8g7 78. a2a3 b3d4 79. a4a5 d4c2 80. a3a2 h6h5 81. a1f1 c8c6 82. f1f3
+h5h7 83. b7a6 d8h4 84. f3f6 g7g8 85. f6g6 c6g6 86. g3g5 c2d4 87. g5e5 h4e7 88. a5a4
+d4f3 89. a6b7 h7h1 90. a4d4 g6h6 91. d4d5 e7f8 92. e5e1 g8h7 93. d5d1 h6h2 94. d1d2
+h1e1 95. d2h2 f3h2 96. b7a6 e1a1 97. a2b3 a1a3 98. b3c4 h7g6 99. c4d4 a3a1 100. d4e3
+g6h5 101. a6b7 a1a6 102. e3d2 h2g4 103. b7c8q a6b7 104. d2d3 g4f2 105. d3d2
+b7a7 106. d2e1 f2d3 107. e1d2 d7d6 108. c8e6 d3c1 109. e6c8 h5h4 110. c3c4 h8h6
+111. d2c2 d6d5 112. c8g4 a7b7 113. c2d2 b7h7 114. g4d7 h4g5 115. d7g4 h7c2 116. d2e3
+c2a2 117. g4d1 a2a6 118. c4c5 a6c8 119. e3d2 c8c7 120. d1h5 g5h5 121. d2d1 c7b6
+122. d1d2 h6h8 123. d2c2 d5d4 124. c2b2 b6c7 125. b2a3 c7g3 126. a3b4 g3e5 127. b4a4
+d4d3 128. b5b6 f8e7 129. a4a3 e5h2 130. b6b7 h2b2 131. a3a4 h8g8 132. b7b8n
+b2f2 133. b8c6 f2h4 134. a4a5 d3d2 135. c6a7 h4f4 136. c5c6 h5h6 137. a5b6 f4f8
+138. b6b5 c1b3 139. a7c8q b3a1 140. b5a5 e7c5 141. c8e7 c5f2 142. e7c8q f8c5
+143. a5a6 f2d4 144. c8a7 h6g7 145. a7c8q g8c8 146. a6b7 c5e5 147. b7a6 e5e4
+148. a6b5 d2d1b 149. c6c7 c8c7 150. b5b4 c7c1 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v5"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. f2f4 g8h6 2. b1c3 a7a5 3. g1h3 e7e6 4. h3g1 a8a7 5. c3d5 d8f6 6. b2b3 f6e7
+7. d5b4 a5a4 8. b4c6 e7f6 9. c6b8 f6e7 10. g2g4 b7b6 11. e2e4 e8d8 12. e4e5
+e7d6 13. f1e2 a7a8 14. g1h3 h6g8 15. g4g5 g7g6 16. a1b1 f8h6 17. h3f2 a8b8 18. f4f5
+e6f5 19. e2d3 d6a3 20. d1h5 c7c6 21. h1f1 a3c5 22. h5h3 c5f2 23. e1f2 f5f4 24. d3f5
+a4a3 25. f5d7 f7f5 26. h3h4 d8e7 27. h4h3 c6c5 28. d7f5 b8a8 29. f1d1 e7f8 30. h3e3
+f8e8 31. f5e6 f4e3 32. f2g2 a8a5 33. g2g1 g8e7 34. e6g8 c8h3 35. b1b2 a5a7 36. d1f1
+h6g7 37. d2d4 a7a6 38. f1d1 e8d7 39. d4d5 e7c8 40. d1d2 d7d8 41. g8e6 h3f5 42. b2b1
+h8e8 43. h2h3 g7h6 44. e6f7 a6a4 45. g1h1 e8e6 46. d5d6 f5e4 47. h1g1 h6f8 48. f7e8q
+e4b7 49. d2g2 e6d6 50. c2c4 b6b5 51. e8c6 e3e2 52. c4b5 e2e1n 53. g2e2 e1d3
+54. e2d2 b7a6 55. c6h1 a4a5 56. h1b7 a6b5 57. b1a1 c5c4 58. g1f1 c4b3 59. b7a6
+d3c1 60. f1e1 b5a4 61. d2d3 f8g7 62. d3f3 a5e5 63. a6e2 d8e8 64. a2b3 a4c6 65. a1b1
+e8e7 66. f3f4 g7f6 67. f4f2 e7e8 68. f2f4 d6d5 69. f4d4 e5e3 70. b1c1 d5e5 71. b3b4
+e3b3 72. g5f6 b3b4 73. e1d2 b4b3 74. d4e4 c8d6 75. e2f3 e8f7 76. c1a1 h7h6 77. e4f4
+f7g8 78. a1c1 b3f3 79. c1c4 c6d7 80. f4h4 e5b5 81. h4d4 f3f1 82. c4a4 a3a2 83. a4a6
+d6e4 84. d2e3 g8f8 85. d4d5 d7c6 86. d5g5 e4g5 87. e3d4 f1f4 88. d4c3 b5b3 89. c3d2
+b3f3 90. a6a5 f4f5 91. d2c1 f8e8 92. a5d5 g5e6 93. d5e5 c6b7 94. e5d5 f3d3 95. d5d7
+d3d6 96. h3h4 e6d8 97. c1c2 f5f4 98. d7g7 f4f3 99. g7h7 d6b6 100. c2d2 f3d3
+101. d2e1 b6b2 102. h7d7 b2h2 103. h4h5 d3d1 104. d7d1 h2e2 105. e1e2 b7e4 106. d1d6
+e4d3 107. e2e3 e8f8 108. e3f4 d3b5 109. f4g4 b5f1 110. h5g6 f8g8 111. d6d4 f1d3
+112. d4a4 d3e2 113. g4f4 e2g4 114. a4a2 g4d7 115. f4e3 d7c8 116. f6f7 d8f7 117. e3d3
+g8f8 118. a2a1 f8e7 119. a1f1 c8h3 120. d3d4 f7d8 121. f1h1 h3e6 122. h1h6 e6f7
+123. d4d3 f7b3 124. h6h7 e7f6 125. h7h6 b3f7 126. d3e4 f7g6 127. e4d5 d8f7 128. h6g6
+f6f5 129. g6g3 f7d6 130. g3c3 d6c4 131. c3e3 c4a5 132. e3e6 a5b3 133. d5d6 f5g5
+134. e6e2 g5h5 135. e2e5 h5h6 136. e5a5 b3d4 137. a5a3 d4e2 138. d6e6 h6g5 139. a3c3
+e2g1q 140. c3f3 g5g4 141. f3c3 g4h4 142. c3d3 g1e2 143. e6f6 e2c3 144. d3f3
+c3e2 145. f6g6 e2g1q 146. g6f6 h4h5 147. f6e7 h5h6 148. f3h3 h6g6 149. h3h6
+g6g7 150. h6h8 g1e2 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v5"]
+[Result "1/2-1/2"]
+
+1. e2e4 a7a5 2. a2a4 f7f5 3. a1a2 f5e4 4. a2a3 g8h6 5. d1h5 h6f7 6. d2d3 e4d3
+7. h5h4 d3d2 8. e1e2 d2c1b 9. a3b3 g7g5 10. f2f4 g5f4 11. h4g4 f7e5 12. g4g6
+e5f7 13. g6c6 h7h6 14. g2g3 b7b6 15. c6c7 b8a6 16. c7e5 h6h5 17. e2f2 c1e3 18. f2f3
+f7e5 19. f3g2 a8b8 20. c2c4 e5c4 21. b3a3 a6b4 22. g1h3 b8a8 23. h3g1 a8a7 24. f1d3
+c4a3 25. b1c3 d8c7 26. d3a6 a7b7 27. h2h4 f8g7 28. a6b7 c7c5 29. g1h3 e3d4 30. b7f3
+c5f5 31. g3f4 a3b1 32. b2b3 f5e6 33. h1d1 h8f8 34. f3d5 b1a3 35. c3a2 e6g4 36. g2f1
+a3c4 37. d5e6 c8b7 38. e6d5 g4f4 39. f1e1 b4c2 40. e1e2 c4e3 41. d1f1 e7e6 42. h3f2
+f4f3 43. e2d2 e8d8 44. d5c6 d7c6 45. f1e1 f3g4 46. e1a1 g7f6 47. a1e1 c2b4 48. a2b4
+e6e5 49. e1d1 c6c5 50. d1c1 b7g2 51. c1c4 d8e8 52. f2h1 d4b2 53. c4c5 g4e4 54. b4a2
+f6g7 55. c5d5 e4d3 56. d2d3 e3d1 57. d5c5 e8d7 58. a2b4 d1f2 59. d3e2 b2c3 60. b4a6
+f8a8 61. c5d5 g2d5 62. a6c7 e5e4 63. c7e6 c3a1 64. b3b4 a8c8 65. e2d2 d7e6 66. d2e2
+a1e5 67. e2f1 e4e3 68. f1e2 c8c2 69. e2e1 f2g4 70. b4a5 g4h6 71. a5b6 d5a8 72. h1g3
+e5f6 73. g3e4 f6h4 74. e1f1 h6f7 75. e4c5 e6d5 76. b6b7 a8b7 77. c5b3 b7c8 78. b3c1
+g7c3 79. c1d3 c2a2 80. d3c1 h4f6 81. c1e2 d5c6 82. a4a5 f7h6 83. e2f4 c8b7 84. f4h5
+c6d7 85. f1g1 f6d8 86. h5f4 c3h8 87. f4h5 h8d4 88. h5g7 d7c8 89. g7h5 d8b6 90. h5g3
+d4b2 91. g3h1 c8d8 92. a5b6 b7c8 93. h1g3 b2d4 94. g3h5 a2d2 95. b6b7 d8e7 96. h5g3
+c8g4 97. g1f1 g4c8 98. f1g1 e7f7 99. g1f1 c8d7 100. f1g1 d7b5 101. g3e4 d2c2
+102. e4d6 f7g8 103. d6f7 e3e2 104. g1g2 d4a1 105. f7h8q c2c8 106. b7b8q b5c4
+107. g2h2 e2e1q 108. b8b4 c4a6 109. b4c4 g8g7 110. c4f4 e1f2 111. h2h3 a1c3
+112. f4f6 c3f6 113. h8f7 f2h4 114. h3g2 f6d4 115. f7d8q a6b7 116. d8b7 h4f2
+117. g2h1 c8c3 118. b7d6 c3c7 119. d6e8 g7h7 120. e8c7 h6f7 121. c7a6 f2f4 122. a6b4
+f4c7 123. b4c2 c7d6 124. c2e1 d6c5 125. e1c2 c5c6 126. h1h2 c6e4 127. c2a1 e4d3
+128. h2h1 d3c4 129. a1c2 c4f1 130. h1h2 f1c1 131. c2e3 d4b2 132. h2g3 c1c8 133. e3g4
+b2d4 134. g4f6 h7h8 135. f6d7 c8b7 136. g3f4 d4b2 137. f4f5 b7b3 138. d7f6 b3a4
+139. f6d7 b2e5 140. d7f8q e5d4 141. f8h7 f7h6 142. f5e6 a4a8 143. h7g5 a8g2
+144. g5f3 g2b2 145. f3h2 d4c5 146. h2g4 b2c3 147. g4e3 c3e3 148. e6d7 e3g1 149. d7e8q
+g1e3 150. e8d7 h6g4 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v11"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. f2f4 b7b5 2. e2e4 g7g6 3. f1e2 c7c5 4. e1f2 f7f6 5. e2f1 d8b6 6. f1b5 b6c6
+7. d1e1 d7d5 8. g1e2 e8d7 9. b5a4 c6b5 10. b1a3 d5d4 11. e2d4 f6f5 12. e4f5
+f8g7 13. b2b4 g7e5 14. h1f1 b5a4 15. c2c4 e5f6 16. d4c6 f6h4 17. g2g3 a4b5 18. g3h4
+d7c6 19. a3c2 c6b7 20. f1h1 e7e5 21. e1e5 a7a5 22. h1d1 g8h6 23. f5g6 h6f5 24. d1f1
+f5e7 25. e5g7 b7c6 26. f2e2 c8d7 27. c4b5 c6b7 28. c2e1 d7g4 29. e2d3 b7c7 30. e1c2
+c5b4 31. g7f8q g4e2 32. d3e4 e7c6 33. f1d1 a8a7 34. c2e1 e2h5 35. f8f6 b8a6
+36. b5c6 h8a8 37. e4f5 a7b7 38. e1d3 h5d1 39. f6e5 c7b6 40. e5c5 a6c5 41. d3e5
+a8d8 42. e5f7 b7d7 43. f7d8q d1b3 44. h2h3 d7f7 45. f5e5 f7f8 46. g6g7 h7h6
+47. g7g8q b6b5 48. a1b1 b3g8 49. a2a4 c5a4 50. e5e4 a4b2 51. d2d3 g8e6 52. d8b7
+f8f7 53. b7c5 f7f4 54. e4f4 a5a4 55. c5a6 b5b6 56. h4h5 e6g8 57. b1b2 a4a3 58. h3h4
+g8f7 59. d3d4 f7e8 60. b2b1 b6a7 61. c1e3 a7b6 62. b1f1 e8f7 63. f4g4 f7e6 64. g4f3
+e6h3 65. e3g5 b6a7 66. f1a1 h6g5 67. a1g1 h3e6 68. g1g2 g5g4 69. f3g3 a7a6 70. g2c2
+a6b5 71. c2c5 b5b6 72. c5a5 e6a2 73. a5a7 a2g8 74. a7b7 b6a6 75. h5h6 g8c4 76. b7h7
+b4b3 77. h4h5 c4e2 78. h7h8q e2d3 79. c6c7 d3b5 80. h8g8 b5c4 81. c7c8n a6b7
+82. g8f8 c4b5 83. f8f1 b5c4 84. f1a1 b7c6 85. g3g2 c4e6 86. c8e7 c6d6 87. h6h7
+e6d5 88. e7d5 g4g3 89. h7h8n d6d7 90. a1e1 d7d8 91. d5f6 d8c8 92. g2h1 c8c7
+93. h1g2 c7b8 94. e1e5 b8a7 95. f6g4 a7b7 96. e5g5 b7a6 97. g2f3 a6b6 98. g5f5
+b6b7 99. f5a5 b3b2 100. a5a7 b7b6 101. a7c7 b6c7 102. f3e2 c7c6 103. g4f6 c6c7
+104. f6d7 c7d8 105. d7f8q b2b1q 106. f8e6 d8c8 107. e6g7 b1f1 108. e2d2 f1b5
+109. d2e1 a3a2 110. h8f7 c8d7 111. f7d8q b5d3 112. d8e6 d3c4 113. g7e8q c4c1
+114. e1e2 c1c2 115. e2f3 a2a1q 116. e6d8 c2f5 117. f3g3 a1a8 118. e8c7 a8e4
+119. h5h6 f5f6 120. d4d5 f6f4 121. g3h3 d7e7 122. c7a6 f4h2 123. h3h2 e4f3 124. d8e6
+f3c3 125. a6c5 c3e3 126. c5a6 e3f4 127. h2g2 f4e4 128. g2g3 e4e2 129. e6c5 e2a6
+130. c5d7 e7e8 131. d7f8q e8f7 132. g3h4 a6b5 133. h4g3 b5a5 134. f8d7 a5c5
+135. g3f3 c5b6 136. d7f6 f7f8 137. f6h7 f8f7 138. f3e2 b6b5 139. e2d2 f7g6 140. d5d6
+b5c4 141. d2e1 g6h7 142. e1d1 c4d4 143. d1c2 d4d6 144. c2c1 d6d2 145. c1b1 h7g6
+146. b1a1 d2e1q 147. a1a2 g6f5 148. h6h7 e1e8 149. a2b3 e8e3 150. b3c4 e3d3
+1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v11"]
+[Result "1/2-1/2"]
+
+1. e2e3 c7c6 2. g1e2 f7f5 3. b1c3 d8b6 4. c3e4 b6c7 5. h2h3 d7d5 6. f2f3 g7g6
+7. a2a3 g8h6 8. e4g5 h6g4 9. b2b3 a7a5 10. e3e4 g4f2 11. e2g1 h7h5 12. e4d5
+c6d5 13. g5e4 f5f4 14. e4f6 e7f6 15. c2c3 c7c3 16. d1c2 f8c5 17. c2a2 c8d7 18. g2g4
+c3e5 19. g1e2 f2h3 20. f1h3 e8d8 21. h1g1 c5b6 22. g1g3 e5c7 23. a2c2 f4g3 24. h3g2
+c7d6 25. c2b2 b6d4 26. f3f4 d7c8 27. b2b1 d6f8 28. d2d3 d4c5 29. g2f1 g3g2 30. a1a2
+c5b4 31. a3b4 h8h7 32. c1b2 d8d7 33. b2e5 f8e8 34. f1g2 h7e7 35. b1b2 d7e6 36. e1d1
+e7d7 37. g2f1 d7d8 38. d1e1 b8d7 39. f4f5 g6f5 40. a2a4 b7b6 41. a4a5 a8a5 42. b2a3
+a5a3 43. e5d6 d7c5 44. e1f2 e8f7 45. d6f8 c5b3 46. g4h5 f7b7 47. f8d6 e6f7 48. d6f8
+f7g8 49. f8d6 b7g7 50. d6e5 g7f8 51. e2d4 a3a2 52. f2g1 c8a6 53. f1e2 a2a1q
+54. g1h2 a1a2 55. d4f3 a2a5 56. h2h1 g8g7 57. d3d4 d8a8 58. e2d1 a8e8 59. e5h2
+e8d8 60. h1g1 a6f1 61. b4a5 f8c5 62. g1h1 f1d3 63. f3d2 c5c6 64. d2f3 c6c1 65. h2b8
+g7h6 66. a5a6 d8b8 67. f3e1 b6b5 68. e1c2 b8d8 69. c2a1 c1c6 70. a1c2 c6b6 71. h1g1
+d3e2 72. a6a7 b6c7 73. a7a8n c7h7 74. c2e3 d8h8 75. g1h1 h8a8 76. e3f1 b3a1
+77. h1g1 e2g4 78. f1h2 b5b4 79. d1c2 h6g7 80. c2e4 g7h8 81. h2g4 h7a7 82. e4h1
+a8g8 83. g1g2 a1c2 84. g2g1 a7a5 85. g1f2 g8g6 86. h1g2 a5a7 87. g2h1 a7c5 88. g4h2
+g6h6 89. h2g4 h6h5 90. f2g2 c2a3 91. g4h2 a3c2 92. g2g1 c5e7 93. h2g4 e7h7 94. h1g2
+c2a3 95. g4h2 h7g6 96. g1h1 g6h7 97. h1g1 h7a7 98. h2f1 a7b8 99. f1h2 b4b3 100. h2g4
+a3b1 101. g4f6 b8a7 102. f6g4 a7a3 103. g4e5 a3f8 104. g2e4 b1d2 105. e5d3 d2b1q
+106. d3c1 h5h1 107. g1g2 h1h5 108. g2f2 f8c5 109. f2e2 c5e7 110. e2e3 e7e5 111. c1b3
+e5g7 112. b3a1 g7a7 113. e3f3 a7a6 114. e4b1 h5h6 115. b1a2 h8g7 116. a1c2 a6b5
+117. a2b3 h6e6 118. b3d5 e6e4 119. d5e4 b5d5 120. f3f2 d5c5 121. f2e2 c5b5 122. e2d1
+g7h6 123. d1d2 b5e8 124. e4c6 e8e4 125. c6b7 h6g6 126. c2a3 e4e7 127. d2d1 g6g5
+128. a3c2 e7e1 129. c2e1 g5h5 130. b7f3 h5h4 131. d1e2 h4g5 132. e2e3 g5h6 133. f3c6
+f5f4 134. e3f2 h6g6 135. c6d5 g6g5 136. f2e2 f4f3 137. e2d1 g5h6 138. d5e4 h6g5
+139. e4g6 g5f6 140. g6f7 f6e7 141. f7g6 e7f6 142. e1c2 f6g7 143. g6d3 g7h6 144. d4d5
+f3f2 145. d3a6 h6g5 146. d5d6 f2f1b 147. d6d7 g5h6 148. a6c4 f1d3 149. c2e1
+d3e2 150. d1e2 h6h7 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v7"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. a2a4 b8c6 2. c2c4 c6a5 3. f2f4 g7g5 4. d1c2 b7b5 5. a4b5 c7c5 6. b2b3 g5g4
+7. c1b2 a7a6 8. a1a2 a5b3 9. e2e3 d7d6 10. g1f3 f8g7 11. b2d4 b3c1 12. d4a1
+c1b3 13. e3e4 b3c1 14. h2h3 a6b5 15. a1e5 f7f5 16. a2a4 b5c4 17. f1c4 d8d7 18. a4a2
+e8d8 19. e5c3 a8a6 20. c3g7 d7e8 21. c4e6 e8b5 22. c2c4 a6a2 23. f3g5 c1d3 24. e1e2
+d6d5 25. h1f1 a2d2 26. b1d2 b5c4 27. g7h6 g8f6 28. h3g4 f6d7 29. g5f3 f5e4 30. f3e5
+d3b4 31. e2e1 b4c2 32. e1f2 c4f1 33. d2f1 c2a1q 34. f2e2 h8g8 35. e2d1 d8c7
+36. f1h2 g8h8 37. e6f5 c7b6 38. e5f7 c8a6 39. h2f1 h8d8 40. f5h7 d8a8 41. f7h8q
+e4e3 42. h6g7 e7e5 43. g7f8q a8e8 44. h7c2 e5f4 45. c2e4 e8f8 46. h8g6 f8e8
+47. d1c1 e3e2 48. f1g3 f4f3 49. c1d2 a1b3 50. d2e3 d7f8 51. g6f8 a6d3 52. g2f3
+e8e5 53. f8h7 b6a6 54. h7g5 e2e1r 55. e3f4 e1f1 56. g3h1 e5f5 57. e4f5 a6a5
+58. g5f7 d5d4 59. f5e4 d3e4 60. h1f2 e4c6 61. f7d6 c6b5 62. d6e8 f1b1 63. f4e5
+b1a1 64. e5f5 b3d2 65. f2d3 a1e1 66. d3f4 d2c4 67. g4g5 c4d6 68. f5g4 b5c4 69. f4g2
+d6b7 70. g2e3 b7d6 71. f3f4 c4b5 72. e8c7 e1b1 73. g5g6 c5c4 74. e3c4 d6c4 75. g4g3
+b5e8 76. c7a6 b1b7 77. g3f2 c4e5 78. f2g2 d4d3 79. g2h3 e5d7 80. h3g2 b7a7 81. a6b4
+a7c7 82. g2f2 c7a7 83. f2g3 a5a4 84. g3f3 d7f8 85. f4f5 e8d7 86. f3f4 d7c8 87. b4c2
+c8b7 88. c2b4 b7f3 89. b4d3 f3a8 90. f4g4 a7g7 91. d3f4 a4a5 92. g4h4 a8c6 93. f4e2
+a5a6 94. e2c1 c6b5 95. h4h3 g7e7 96. c1b3 b5c4 97. b3c1 c4d5 98. c1b3 d5c6 99. b3a1
+e7h7 100. h3g3 h7h1 101. a1b3 c6e8 102. g3g4 a6b7 103. b3d4 f8g6 104. d4c6 b7c8
+105. c6e7 c8c7 106. e7d5 c7b7 107. d5b6 g6h8 108. g4f4 h8g6 109. f4f3 b7b6 110. f5f6
+e8c6 111. f3g4 c6b7 112. g4g3 h1h4 113. g3f2 g6f4 114. f2g3 f4e2 115. g3f2 b7h1
+116. f2e3 h4h8 117. f6f7 h1c6 118. f7f8b h8h4 119. e3d2 e2c3 120. f8e7 c6a8
+121. d2c1 c3b1 122. e7h4 a8c6 123. h4g3 b6a6 124. c1c2 c6h1 125. c2b3 a6b7 126. b3a2
+h1f3 127. a2a1 b1a3 128. a1b2 f3h1 129. b2a3 b7a8 130. g3e1 h1d5 131. e1g3 d5b3
+132. a3b2 b3a4 133. b2a1 a4c6 134. g3e5 a8a7 135. e5d4 a7b7 136. a1a2 c6b5 137. d4f2
+b7b8 138. a2b3 b5c4 139. b3c2 c4d3 140. c2c1 d3f5 141. f2d4 f5h7 142. d4b2 h7d3
+143. c1d2 d3c2 144. b2a1 c2e4 145. d2e3 b8a7 146. a1g7 e4g6 147. g7e5 a7a8 148. e3f4
+g6c2 149. e5a1 c2a4 150. f4f5 a4b5 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v7"]
+[Result "1/2-1/2"]
+
+1. e2e3 g8h6 2. e3e4 e7e6 3. e4e5 h8g8 4. d2d4 d8f6 5. g2g4 f6g5 6. f1h3 g5g6
+7. d4d5 a7a5 8. d1e2 b7b5 9. b2b4 g6c2 10. e2d3 h6g4 11. g1e2 c2b2 12. h3g2
+g7g5 13. d3b3 e6d5 14. b3d3 a8a7 15. h1f1 f7f5 16. d3d2 b2a3 17. f2f3 a3c3 18. g2h3
+c3d4 19. h3g4 a7a8 20. b4a5 f5g4 21. e2c3 h7h5 22. c3a4 f8a3 23. d2b4 e8d8 24. a4c5
+b8c6 25. b1c3 d4c5 26. f3f4 a3c1 27. b4a3 c5b6 28. a1b1 c1a3 29. b1b5 b6b7 30. b5b6
+c7b6 31. f1f2 a3b2 32. c3d1 g8g7 33. d1c3 g5f4 34. f2g2 g4g3 35. c3d1 c6a7 36. e5e6
+g3h2 37. e1f1 b7b8 38. g2h2 b2e5 39. a2a4 f4f3 40. e6d7 g7g6 41. h2h1 e5c3 42. h1h2
+c3h8 43. d7c8n g6c6 44. h2e2 d8d7 45. e2e6 c6c3 46. d1e3 a7c8 47. e3c4 h8d4
+48. c4e3 c3c6 49. e3f5 c6d6 50. f5e3 d4e5 51. e3c2 e5d4 52. e6e7 d7c6 53. e7g7
+f3f2 54. g7f7 d6g6 55. a5a6 c8d6 56. f7c7 b8c7 57. c2d4 c6d7 58. d4b3 d5d4 59. f1f2
+h5h4 60. f2f1 d7e8 61. f1e2 c7c6 62. e2d1 c6c3 63. b3a5 c3c8 64. a6a7 g6g4 65. d1e2
+c8c4 66. e2d1 h4h3 67. d1e1 g4g7 68. a5c6 c4b4 69. e1f1 b4a5 70. c6b4 h3h2 71. f1e1
+a8c8 72. a7a8q h2h1q 73. e1d2 a5a8 74. b4a6 h1a1 75. a4a5 c8c3 76. a6b4 c3c2
+77. b4c2 a8b8 78. d2e2 g7g6 79. e2d2 g6e6 80. a5a6 a1h1 81. c2a1 d6f7 82. d2d3
+h1h8 83. a6a7 e8d7 84. a7b8r h8h2 85. a1b3 f7h8 86. b3a5 h2g2 87. b8h8 e6e8
+88. h8h6 e8e5 89. h6h3 e5f5 90. a5b7 g2h1q 91. d3e2 f5b5 92. h3h7 d7c6 93. h7d7
+b5b3 94. b7d6 h1d5 95. d6c8 d5f7 96. d7a7 f7e8 97. c8e7 c6b5 98. a7b7 e8f8 99. b7d7
+f8d8 100. d7d5 d8d5 101. e2d2 b3d3 102. d2e1 d5b7 103. e7g8q d3c3 104. g8e7
+b7h1 105. e1e2 b5a6 106. e2f2 h1c6 107. e7d5 c3h3 108. f2g2 c6b5 109. d5c7 a6b7
+110. c7a8q b5a6 111. a8b6 b7b6 112. g2g1 h3h7 113. g1f2 a6b5 114. f2e1 b5g5
+115. e1f2 h7h4 116. f2f1 g5g8 117. f1e1 g8g4 118. e1d2 d4d3 119. d2c3 b6c5 120. c3b3
+h4h3 121. b3c3 g4h4 122. c3b3 h3f3 123. b3b2 h4g3 124. b2b3 g3f2 125. b3c3 f2d4
+126. c3d2 d4h4 127. d2d1 f3f2 128. d1c1 h4h3 129. c1b1 c5b4 130. b1a1 h3f5 131. a1b1
+f2d2 132. b1c1 d2c2 133. c1b1 c2c6 134. b1b2 f5d7 135. b2b1 c6c7 136. b1b2 d7g7
+137. b2a2 g7d4 138. a2b1 d4h4 139. b1a2 c7e7 140. a2a1 h4d4 141. a1b1 e7e2 142. b1c1
+e2b2 143. c1d1 b4a3 144. d1c1 d4h4 145. c1d1 h4e4 146. d1c1 b2a2 147. c1d1 a2d2
+148. d1d2 e4e6 149. d2c1 e6c6 150. c1d1 c6b7 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v1"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. e2e3 e7e5 2. g2g3 g7g5 3. f1d3 b8c6 4. d1g4 d8f6 5. b1a3 c6b8 6. h2h3 e5e4
+7. a3b5 b7b6 8. a1b1 b8c6 9. g4f3 a8b8 10. e1d1 a7a6 11. f3g2 h7h5 12. h3h4
+d7d5 13. g1f3 f8b4 14. d3e4 c6e5 15. g2h3 g5g4 16. h1h2 b4f8 17. d1e1 f8c5 18. h3g2
+c8f5 19. e4d3 f6d8 20. g2h3 g4f3 21. d3f1 d8f6 22. b5a3 b8a8 23. b1a1 c5e7 24. a3b5
+f6d6 25. b5c3 e5d3 26. e1d1 d3c5 27. h2g2 f5d7 28. f1a6 d6h6 29. a6e2 c5e4 30. h3h2
+d7f5 31. e2b5 h6c6 32. h2h1 e4d2 33. c3d5 a8c8 34. d5c7 e8f8 35. d1d2 c8d8 36. c7d5
+c6a8 37. d2c3 d8e8 38. d5b6 e7b4 39. c3d4 a8a5 40. b6a4 e8e4 41. d4d5 a5b5 42. a4c5
+e4e7 43. c1d2 f5g4 44. a2a4 b5e2 45. a1e1 e2e3 46. d5d6 e3f2 47. h1f1 f2f1q
+48. e1b1 f1f2 49. d6d5 g4h3 50. b1c1 f2e1q 51. g3g4 e7e8 52. d5c6 b4c3 53. b2b4
+e1e5 54. c1a1 e5d5 55. c6b6 d5a2 56. d2e1 c3e5 57. a1d1 e5h2 58. c2c4 f3f2 59. d1d5
+f2f1q 60. b6a5 e8e1 61. d5d4 e1e7 62. d4d6 e7c7 63. d6f6 f1a1 64. g2h2 f8e8
+65. a5a6 c7c6 66. a6b7 a1f6 67. c5e4 f6f2 68. e4c5 a2b2 69. g4g5 b2c1q 70. h2f2
+c6g6 71. b4b5 g6a6 72. b7c7 a6c6 73. c7c6 g8e7 74. c6b7 c1f1 75. a4a5 e7g8 76. f2f7
+f1d3 77. f7f3 h3d7 78. b7a7 d7g4 79. f3f5 d3h3 80. f5f7 g8e7 81. c5a6 g4d1 82. f7f8q
+e8f8 83. g5g6 h3f1 84. a6b8 e7c6 85. a7a8q h8g8 86. g6g7 f8g7 87. c4c5 f1f6
+88. a8b7 g7h7 89. a5a6 g8g1 90. b7c8q c6a7 91. c8d7 f6b6 92. c5c6 d1e2 93. d7d6
+b6d8 94. d6e6 d8d5 95. e6f6 g1g7 96. b5b6 d5g5 97. f6e6 g7g8 98. e6d6 a7b5 99. d6d7
+e2f3 100. d7e6 g8g7 101. a6a7 b5c7 102. e6d6 c7b5 103. d6e6 h7h8 104. a7a8r
+g5g6 105. e6e5 f3g4 106. a8a5 g4e2 107. a5a2 b5d4 108. b8d7 d4e6 109. c6c7 g7h7
+110. d7f8q g6g8 111. c7c8q e2a6 112. a2a5 e6d8 113. c8c7 a6f1 114. f8h7 g8g4
+115. c7d7 f1e2 116. d7a4 d8e6 117. a5c5 g4g2 118. c5c3 e2f1q 119. c3h3 g2f3
+120. a4a7 f3f8 121. h3h1 f8c5 122. e5f6 e6d4 123. a7a5 c5b5 124. a5b5 d4e2 125. h7g5
+h8g8 126. h1h2 f1h3 127. b5c5 h3f1 128. c5c6 f1h3 129. c6d7 h3f1 130. d7b5 g8h8
+131. g5f3 f1h3 132. h2e2 h8g8 133. e2e3 h3f5 134. b5e2 f5h3 135. f6g5 g8h7 136. e2d3
+h3f5 137. d3b1 h7h8 138. e3e8 h8g7 139. b1c1 f5d3 140. e8d8 d3a6 141. c1d1 g7f7
+142. d8d6 a6b5 143. d1e1 b5c6 144. e1e7 f7e7 145. d6c6 e7f8 146. f3h2 f8e7 147. g5h6
+e7f7 148. h2g4 f7f8 149. c6g6 h5g4 150. g6c6 f8g8 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v1"]
+[Result "1/2-1/2"]
+
+1. g1h3 f7f5 2. a2a4 b8a6 3. h3f4 b7b5 4. f4d5 h7h5 5. a4a5 g8h6 6. h1g1 h6g4
+7. b2b3 g4h6 8. d2d4 h6f7 9. c1g5 a6b4 10. g5f4 d7d6 11. f4c1 e7e5 12. c2c4
+h8g8 13. e2e3 h5h4 14. g1h1 a8b8 15. d1d2 h4h3 16. h1g1 b8a8 17. g2g4 c8a6 18. d2a2
+g8h8 19. c4c5 b4c2 20. e1e2 d8f6 21. d5c3 f6e6 22. c3d1 h8h6 23. c1a3 e8d8 24. e3e4
+f5g4 25. g1g2 e6f5 26. d4e5 c2a1q 27. b1d2 c7c6 28. e4f5 g7g5 29. d2b1 h3g2
+30. e5d6 g2f1q 31. e2d2 f8g7 32. d1b2 h6h7 33. h2h3 d8e8 34. b3b4 g4h3 35. f5f6
+g7f8 36. b2d3 h7h4 37. d3c1 h4d4 38. d2e3 f7d6 39. f6f7 e8d7 40. a2b3 a8c8 41. c1e2
+d4c4 42. e2g3 c4g4 43. b3e6 d7d8 44. g3e2 g4g2 45. a3c1 g5g4 46. f2f3 f1e2 47. e3d4
+e2e1q 48. e6g4 d6f7 49. c1h6 e1e8 50. h6d2 f7g5 51. g4e6 f8c5 52. d4c3 h3h2
+53. e6e8 d8c7 54. e8f7 c7b8 55. d2e3 g2d2 56. e3d2 g5h3 57. f7f4 c8c7 58. d2e3
+c5e3 59. f4c4 c7h7 60. c4f1 h7h8 61. f1f2 b8c7 62. f2c2 c7b8 63. c2f2 h2h1r
+64. b1a3 a1b3 65. f2e2 b3c1 66. a3c2 h3f4 67. e2g2 h1h5 68. g2h1 f4e6 69. h1d1
+b8b7 70. d1d6 h5h6 71. c2a1 e3b6 72. d6f4 h8b8 73. f4d2 h6h1 74. d2c2 b8h8 75. c2f2
+h1h6 76. f2c2 h8b8 77. c2c1 b6e3 78. c1f1 e6c5 79. a1b3 c5a4 80. c3d3 e3g5 81. f1e2
+g5e7 82. e2d2 b8c8 83. d2e3 b7a8 84. b3d2 h6h1 85. d3e2 c8b8 86. f3f4 h1h6 87. e3e4
+h6h2 88. e2f3 e7c5 89. b4c5 b8h8 90. e4c4 h8c8 91. c4b4 a8b7 92. f4f5 h2h6 93. b4g4
+h6h8 94. d2b3 c8c7 95. f3e2 c7e7 96. e2f3 h8b8 97. f3g2 e7c7 98. g4g5 c7d7 99. g2h2
+b7c7 100. g5h5 b8b7 101. h2h1 d7e7 102. h5h8 b5b4 103. h8g8 e7e4 104. g8c4 a6c4
+105. h1g1 a4b6 106. g1f2 e4e1 107. f2e1 c7b8 108. a5b6 b7c7 109. b3d4 c7c8 110. f5f6
+c4f7 111. e1e2 c8f8 112. b6b7 b4b3 113. d4f5 f7e6 114. e2d2 e6d7 115. f5h6 d7e8
+116. f6f7 f8f7 117. d2e2 f7f4 118. h6g4 f4d4 119. e2f2 d4d7 120. f2g2 d7d6 121. g4f2
+d6d2 122. g2h3 d2e2 123. f2d3 e8f7 124. d3e1 e2a2 125. h3h4 a2a4 126. h4g5 f7g8
+127. e1d3 b8b7 128. g5g6 a4a6 129. d3b4 b7c8 130. g6h6 a6a3 131. b4a2 c8b7 132. a2c3
+a7a6 133. c3e4 a3a1 134. h6h5 a1c1 135. e4g5 b7a7 136. g5h7 c1c3 137. h5g6 g8f7
+138. g6f7 a7a8 139. f7g6 c3c4 140. g6h6 c4b4 141. h6g6 b4b5 142. g6f7 b5b7 143. f7f6
+b7h7 144. f6e5 h7h5 145. e5d6 h5h3 146. d6e6 a8b8 147. e6f7 b8c7 148. f7f8q
+h3h1 149. f8g7 c7b7 150. g7f8q b3b2 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v5"]
+[Black "champion v0"]
+[Result "0-1"]
+
+1. h2h4 e7e5 2. b1a3 d8h4 3. h1h2 h4e4 4. h2h3 h7h5 5. g1f3 e4c6 6. f3e5 a7a6
+7. h3b3 a6a5 8. b3f3 c6b5 9. e5g6 b5d5 10. g6e7 d5d4 11. a3b5 d4c5 12. e2e3
+c5b5 13. g2g4 b5f1 14. e1f1 c7c6 15. f3f7 e8f7 16. d1f3 f7e6 17. e3e4 h8h7 18. f3e3
+b8a6 19. e3e2 b7b5 20. e7d5 h7h6 21. d5c7 e6e5 22. c7e6 f8b4 23. e6g7 h6g6 24. g7e6
+e5d6 25. a1b1 h5h4 26. a2a4 a6c7 27. e2e3 g6f6 28. e6c7 d6e5 29. f1g2 c8b7 30. g2h2
+f6f3 31. h2g2 b4c3 32. d2c3 b5a4 33. c1d2 c6c5 34. e3d3 f3f8 35. b1h1 a8c8 36. h1b1
+c8e8 37. b2b3 f8f5 38. g4g5 e8f8 39. g2f1 f5f7 40. c7b5 a4a3 41. c3c4 b7e4 42. d2c3
+e5f5 43. c3f6 d7d6 44. d3d1 e4a8 45. b1a1 f7d7 46. d1d6 d7a7 47. d6b8 h4h3 48. b5d4
+f5g4 49. b8b6 f8b8 50. b6d8 g8h6 51. f6e5 a7c7 52. a1c1 b8b3 53. d8e8 c7b7 54. f1e2
+b7c7 55. d4f3 a8b7 56. e5f6 b3f3 57. e8e7 h6f7 58. c2c3 f7e5 59. c1b1 b7e4 60. e7e8q
+e4h7 61. e8d7 g4h4 62. b1b6 c7b7 63. d7f5 h3h2 64. f5e4 h4h3 65. e4f3 e5f3 66. f6g7
+a5a4 67. b6g6 a3a2 68. g7d4 b7b6 69. g6d6 b6b4 70. d4g7 b4b5 71. d6d2 h7d3 72. e2d1
+a2a1q 0-1
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v5"]
+[Result "1/2-1/2"]
+
+1. c2c4 e7e5 2. d2d4 h7h5 3. b1a3 c7c5 4. b2b4 e8e7 5. a3b5 d8b6 6. h2h3 g7g5
+7. c1g5 g8f6 8. d1c2 e5d4 9. b5c3 b6e6 10. c2d1 e6a6 11. g5h6 e7d8 12. d1a4
+d8e7 13. h6f8 e7e6 14. f2f3 a6a5 15. g2g4 c5b4 16. a4c6 d7c6 17. g4g5 f6g8 18. c3d5
+c6d5 19. c4d5 a5d5 20. e2e3 e6e5 21. e3e4 d5b3 22. f1b5 g8h6 23. b5e8 b3c2 24. f8e7
+h8f8 25. h1h2 c2h2 26. e7f6 e5d6 27. h3h4 c8h3 28. f6d8 b4b3 29. f3f4 b7b5 30. f4f5
+h3f1 31. e8c6 d6c5 32. c6b5 h2b2 33. e1f1 b2c1q 34. f1g2 b3a2 35. d8c7 c1a3
+36. c7b6 c5b6 37. g1h3 a3a6 38. a1e1 h6f5 39. b5d7 f8h8 40. d7c6 a6f1 41. g2f1
+f5e7 42. h3g1 b8c6 43. e1b1 c6b4 44. b1a1 a8e8 45. f1e1 h8f8 46. g1e2 b4a6 47. e1d1
+b6b7 48. e2d4 f8g8 49. a1a2 e8d8 50. a2a3 b7c8 51. g5g6 d8d7 52. g6g7 c8c7 53. a3a6
+e7g6 54. d1d2 g8f8 55. g7g8b f8c8 56. d2d3 g6h8 57. a6a5 f7f6 58. d3c2 c7b8
+59. c2d3 c8e8 60. a5b5 b8c8 61. d3e3 d7d8 62. e4e5 h8f7 63. b5b2 e8f8 64. g8f7
+d8d5 65. b2b6 f8f7 66. d4b3 f7f8 67. b3a1 f8e8 68. b6b1 d5d4 69. b1b4 e8f8 70. b4b6
+f6e5 71. a1c2 d4d1 72. c2d4 f8g8 73. e3e4 d1e1 74. e4d5 a7a5 75. b6e6 e1e3 76. e6h6
+c8d8 77. d5d6 e3e1 78. h6h8 g8e8 79. d4f3 e5e4 80. h8e8 d8e8 81. d6d5 e1f1 82. d5c6
+e4f3 83. c6b5 f1g1 84. b5a6 e8d7 85. a6a7 d7d8 86. a7b7 g1g5 87. b7a8q d8e8
+88. a8b8 g5d5 89. b8b7 a5a4 90. b7b6 a4a3 91. b6b7 e8d8 92. b7a7 d5e5 93. a7a6
+e5b5 94. a6a7 b5b6 95. a7b6 d8e8 96. b6a5 e8e7 97. a5a4 e7f6 98. a4b4 f6f5 99. b4a5
+a3a2 100. a5b6 a2a1q 101. b6c7 a1g1 102. c7b8q g1f2 103. b8b7 f5e5 104. b7b8q
+e5f6 105. b8b7 f2d2 106. b7c6 d2e1q 107. c6b7 e1d1 108. b7a7 d1d5 109. a7b6
+d5e5 110. b6c6 f6f5 111. c6d7 e5f4 112. d7d8q f4e3 113. d8c8 e3e5 114. c8b7
+e5f6 115. b7c7 f6c3 116. c7b6 c3c5 117. b6a6 c5f8 118. a6b7 f5g4 119. b7a7 g4h3
+120. a7a6 f8b8 121. a6a5 b8b5 122. a5b5 h3h4 123. b5c4 h4h3 124. c4d4 h3g4 125. d4d5
+h5h4 126. d5e6 g4h5 127. e6d5 h5g5 128. d5d4 g5g4 129. d4c4 g4g5 130. c4c3 f3f2
+131. c3b4 f2f1n 132. b4c4 g5f6 133. c4c3 f1h2 134. c3d2 f6g5 135. d2e2 g5h5
+136. e2d2 h2g4 137. d2c3 g4h6 138. c3c2 h5g5 139. c2b1 h6g8 140. b1c1 h4h3 141. c1b2
+g5f5 142. b2c3 g8h6 143. c3d3 h6g8 144. d3e3 f5e5 145. e3e2 e5e4 146. e2d1 h3h2
+147. d1c2 g8f6 148. c2d1 e4e3 149. d1c1 e3d3 150. c1b1 d3e4 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v11"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. g1h3 h7h5 2. h3g1 h8h7 3. g2g3 b7b5 4. b1a3 d7d5 5. f1g2 h7h8 6. g2f1 b5b4
+7. e2e4 c8e6 8. e4e5 d8c8 9. g1e2 a7a6 10. e2g1 d5d4 11. a3b1 g8h6 12. e1e2
+b8d7 13. g1h3 d7b6 14. d2d3 b6a4 15. b1c3 a4c3 16. e2f3 c3a2 17. c2c3 a6a5 18. c1e3
+b4b3 19. e3d2 h8h7 20. d1b3 e8d7 21. a1c1 d7c6 22. h3g1 a2b4 23. c1b1 a8a7 24. b1e1
+e6b3 25. f1e2 c6c5 26. f3g2 g7g6 27. d2g5 d4c3 28. g5e7 c5d5 29. b2c3 b4c6 30. g2f3
+d5e5 31. e7a3 h7g7 32. e2f1 e5f6 33. a3f8 c8d8 34. f8b4 d8d6 35. g1h3 d6e6 36. f1g2
+f6f5 37. b4e7 e6d5 38. f3e3 c6b8 39. e7c5 b3a2 40. e1c1 f5e5 41. e3d2 a2b3 42. c1e1
+e5f5 43. h3f4 b3d1 44. h1g1 b8a6 45. f4e2 d5d8 46. g3g4 f5e6 47. c5b4 c7c5 48. g4h5
+e6e7 49. f2f3 d8b6 50. h5g6 f7g6 51. g1f1 b6b8 52. b4c5 e7f7 53. e2g1 b8g8 54. c5f2
+d1b3 55. g2h1 b3c2 56. g1h3 g8h8 57. d2c2 h8c8 58. e1e7 f7f8 59. h3g5 c8b7 60. f2h4
+b7c7 61. g5e6 f8g8 62. e7e8q g8h7 63. e6f8 h7g8 64. e8e5 c7b8 65. h4f6 b8b7
+66. e5f5 b7b1 67. c2b1 a6b4 68. b1b2 g6g5 69. b2b3 h6f7 70. f6d4 b4c6 71. c3c4
+a7a8 72. f5g5 a8d8 73. g5a5 f7d6 74. a5g5 c6a7 75. b3a3 d6f7 76. a3b2 f7e5 77. f8e6
+e5g6 78. b2b1 a7c8 79. d4b2 g7f7 80. g5g1 d8d6 81. e6c5 f7f6 82. f1f2 d6a6 83. c5e4
+f6f3 84. e4d2 a6a3 85. d2e4 f3g3 86. c4c5 g3f3 87. b1c1 g8f7 88. f2f3 f7e6 89. f3e3
+c8e7 90. c1d2 a3a8 91. e3f3 a8c8 92. e4f2 c8g8 93. d2e3 g8e8 94. g1f1 g6e5 95. f1a1
+e5d7 96. d3d4 e7d5 97. e3e2 d5b6 98. f3e3 e6f6 99. h1a8 b6a4 100. e2f1 d7f8
+101. b2c1 a4c3 102. a1a5 f6f7 103. e3d3 e8e5 104. a8h1 f7g6 105. h2h4 c3b5 106. a5a7
+f8e6 107. h1b7 g6g7 108. f1g1 b5d4 109. a7a6 e6c7 110. a6a7 e5h5 111. b7f3 h5f5
+112. a7a6 f5e5 113. a6a3 e5e8 114. c1h6 g7g8 115. a3a2 d4e6 116. f3b7 e6c5 117. g1f1
+e8e4 118. b7c8q e4e5 119. a2a8 c5e4 120. f1e1 e5c5 121. h6f8 e4d6 122. a8a5
+c5c6 123. f8d6 c6a6 124. d6a3 g8g7 125. c8d7 a6a8 126. d3f3 a8b8 127. f3f8 b8b7
+128. f2h1 c7d5 129. h4h5 d5c3 130. a3d6 c3e2 131. f8f4 b7b5 132. d7f5 g7f6 133. e1e2
+b5a5 134. f5d3 f6e6 135. e2f2 a5e5 136. d3e2 e5f5 137. e2g4 e6d7 138. h5h6 d7c8
+139. h6h7 c8d7 140. h7h8q d7c6 141. h8g8 f5a5 142. f2g3 a5e5 143. g4h3 c6d6
+144. g3h2 e5c5 145. f4a4 d6c7 146. h3e6 c5c1 147. g8g1 c1c5 148. a4g4 c5f5 149. e6c4
+c7c6 150. g4g7 f5f4 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v11"]
+[Result "1/2-1/2"]
+
+1. c2c3 g8f6 2. d1c2 b7b6 3. b1a3 a7a5 4. c3c4 g7g5 5. d2d4 f8h6 6. c2f5 f6g8
+7. f5d3 e8f8 8. c1g5 h6g7 9. a3b1 a8a7 10. e2e4 g7f6 11. d3f3 a7b7 12. b1a3
+d7d6 13. f3e3 d8e8 14. h2h3 c8d7 15. e1d1 c7c6 16. d1e2 f6g7 17. e3g3 d7h3 18. g5h6
+h3f5 19. f2f3 e8d7 20. g3d6 c6c5 21. h1h3 d7b5 22. d6e5 f5d7 23. e5h5 g7h6 24. h5h6
+f8e8 25. e2e3 f7f6 26. h6f6 g8f6 27. e3f2 f6g4 28. f2e1 g4f6 29. a1c1 b5a4 30. a3b5
+h8g8 31. b2b3 h7h5 32. h3h5 a4a2 33. b5c3 d7h3 34. h5h4 e7e5 35. d4e5 b7h7 36. c1c2
+b8c6 37. g1e2 g8g4 38. c3a4 e8f7 39. e1f2 h7h8 40. h4h6 h8e8 41. c2d2 g4g5 42. d2b2
+e8b8 43. e5e6 f7e6 44. h6g6 c6e7 45. b2a2 b8d8 46. a2a3 e7c8 47. g6g8 g5d5 48. a4b2
+d5d1 49. g8f8 c8d6 50. b2d3 d8a8 51. e2g3 e6e7 52. f8e8 e7e8 53. d3e1 d6c8 54. f3f4
+e8d7 55. f1e2 d1e1 56. a3a5 f6h5 57. a5a3 c8a7 58. g3f1 a8f8 59. a3a5 f8e8 60. a5a7
+d7e6 61. f2e1 e8a8 62. e2h5 e6f6 63. e1d1 b6b5 64. b3b4 b5c4 65. h5f7 a8c8 66. f7h5
+h3d7 67. h5e2 c4c3 68. f1e3 c8e8 69. a7a3 c5b4 70. a3a4 d7a4 71. d1e1 c3c2 72. e2f1
+b4b3 73. f1e2 a4d7 74. e1d2 e8e7 75. e3c4 d7a4 76. c4a5 f6g7 77. e2d1 e7b7 78. d2c1
+a4d7 79. g2g4 c2d1b 80. c1d1 d7g4 81. d1e1 g4f5 82. e4f5 g7g8 83. a5b7 g8f8
+84. b7d6 f8e7 85. d6b7 e7f7 86. b7a5 f7f6 87. e1f1 f6f5 88. a5b3 f5f4 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v7"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. b2b3 b8c6 2. c1b2 c6b8 3. f2f3 d7d6 4. c2c4 a7a5 5. a2a3 f7f6 6. b2c1 c7c5
+7. e1f2 g7g5 8. d1c2 g8h6 9. g2g4 d8d7 10. h2h4 b7b5 11. a3a4 d6d5 12. c4d5
+d7c7 13. c2f5 c7h2 14. f1g2 c8b7 15. f5c8 e8f7 16. c8c5 h2h3 17. d2d4 h6g4 18. f2f1
+b7c6 19. h4g5 c6d7 20. c5d6 h3h5 21. h1h2 d7c6 22. h2h1 e7e6 23. f1e1 c6d7 24. d6f8
+f7f8 25. f3g4 e6e5 26. e2e4 d7e6 27. e1f2 e6f5 28. h1h2 a8a6 29. a1a3 f5g6 30. g1e2
+h5h6 31. d4e5 a6a8 32. f2g3 a8a7 33. g2h3 g6e8 34. g3g2 h6g7 35. g2f2 a7e7 36. e2g1
+e7e6 37. g5f6 e8h5 38. g1f3 g7c7 39. c1e3 b8d7 40. e3b6 c7b6 41. f2g3 b5b4 42. a3a2
+e6e7 43. b1a3 h7h6 44. f3g1 b6c5 45. a2e2 c5g1 46. g3f4 g1g3 47. f4g3 d7c5 48. e2f2
+c5b3 49. g3f4 e7e8 50. g4h5 b3c5 51. e5e6 c5d7 52. h3f5 e8a8 53. f2f3 d7e5 54. f5g4
+h8g8 55. h2h4 e5c6 56. f3f2 b4a3 57. g4f5 a8b8 58. f5g4 b8e8 59. f2f1 c6e7 60. e4e5
+e7f5 61. f1f2 f5h4 62. f2h2 g8g6 63. e6e7 e8e7 64. h2f2 h4g2 65. f4g3 e7e8 66. h5g6
+e8c8 67. g4f5 c8c7 68. f6f7 c7b7 69. f5d7 b7b4 70. g3h2 g2e3 71. f2f5 b4e4 72. h2g3
+e3d5 73. f5f1 e4d4 74. d7c8q d4d2 75. f1a1 d5c7 76. a1d1 f8e7 77. f7f8q e7f8
+78. g3f4 f8e8 79. e5e6 d2d4 80. f4g3 c7e6 81. d1d3 d4d8 82. c8b7 d8d7 83. d3d2
+a3a2 84. g3h2 e6f8 85. h2h1 a2a1b 86. b7a8q a1h8 87. a8c6 h8c3 88. d2d1 c3b4
+89. h1g1 h6h5 90. d1d5 b4c5 91. d5c5 f8g6 92. c6b5 e8f7 93. c5e5 f7g8 94. e5d5
+d7c7 95. b5d7 g8f7 96. d5g5 f7g7 97. d7f5 g7g8 98. f5h3 c7c3 99. g5g2 h5h4 100. g2f2
+c3c8 101. f2b2 g6h8 102. b2b4 g8f8 103. g1f2 c8c7 104. b4e4 f8f7 105. h3f5 h8g6
+106. f2g2 f7f6 107. e4e7 c7b7 108. g2g1 b7b3 109. e7f7 f6g5 110. f7h7 b3e3 111. f5c8
+e3a3 112. h7h6 g6e7 113. g1g2 a3a1 114. h6h7 e7g6 115. h7h6 a1a3 116. c8a6 a3h3
+117. a6f1 g5g4 118. f1d3 h3h2 119. g2g1 g6e5 120. h6a6 h2c2 121. d3h7 e5f3 122. g1f1
+g4g3 123. a6b6 c2a2 124. b6g6 f3g5 125. g6e6 a2b2 126. e6e4 g3f3 127. e4e5 f3g3
+128. e5e1 b2h2 129. h7d3 h2h1q 130. f1e2 g5e6 131. d3c2 e6c5 132. c2b1 c5d3
+133. b1a2 d3c5 134. e2e3 h1f1 135. a2f7 f1h1 136. f7e8q g3g4 137. e1b1 h1d1
+138. e8h5 g4f5 139. b1b8 d1d5 140. b8b1 c5e4 141. e3e2 e4g5 142. h5g6 f5f4 143. b1e1
+d5d3 144. e1d1 d3h3 145. g6h5 h3e3 146. e2d2 h4h3 147. d2c2 g5h7 148. d1e1 e3d3
+149. e1e7 d3d6 150. h5f3 h7f6 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v7"]
+[Result "1/2-1/2"]
+
+1. c2c4 g7g6 2. b1c3 b7b5 3. g1f3 c7c5 4. f3g1 e7e6 5. b2b3 e6e5 6. c4b5 e5e4
+7. g1f3 a7a5 8. d1c2 g8f6 9. c3d5 d8e7 10. d5c7 e8d8 11. c7e6 d7e6 12. f3g1
+b8d7 13. c1b2 e7d6 14. f2f4 f6g8 15. h2h3 f8g7 16. b5b6 d6b8 17. b3b4 g7b2 18. h1h2
+h7h6 19. c2a4 b2a3 20. g2g4 e4e3 21. f4f5 b8b6 22. f5e6 b6a6 23. h2f2 c8b7 24. g4g5
+a8c8 25. a4b5 h8h7 26. f2f5 b7g2 27. f5c5 a6e6 28. c5c6 g8f6 29. d2d3 e6f5 30. b5d5
+a5b4 31. c6b6 f5d3 32. e2d3 c8c7 33. d5b3 d7b8 34. b3c3 c7e7 35. b6f6 h6h5 36. a1b1
+a3c1 37. b1b2 g2b7 38. c3c4 e7d7 39. f6c6 d7c7 40. c4c2 b7a8 41. c6c7 a8c6 42. c2a4
+d8e8 43. a4c2 h7h6 44. c7b7 e3e2 45. b2b4 c1d2 46. e1f2 e2e1q 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v1"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. b2b3 g7g5 2. g2g3 f8h6 3. e2e4 b8a6 4. d2d4 a6b8 5. e4e5 b7b5 6. d1h5 c8a6
+7. b1d2 c7c5 8. h5h3 d8b6 9. a2a3 b6c7 10. a1b1 e7e6 11. d2c4 b5c4 12. b3b4
+c7b6 13. g3g4 a6b7 14. f2f4 b7c6 15. e1d2 c6e4 16. b4c5 b6b7 17. h3g2 e4d3 18. d2c3
+b7b1 19. g2d5 b1b4 20. c3b4 g8f6 21. e5f6 d3e4 22. b4b5 c4c3 23. d5f5 h6g7 24. b5b4
+e8d8 25. b4a5 a7a6 26. c1b2 e4h1 27. a5a4 h8e8 28. f5e4 d7d6 29. b2c1 h1e4 30. f4f5
+e4d5 31. f1a6 g7h8 32. h2h4 e6f5 33. g4f5 b8c6 34. h4h5 g5g4 35. g1f3 d8d7 36. c1b2
+a8b8 37. a6b5 g4f3 38. h5h6 d7c8 39. b5d3 d6c5 40. d3b5 c8b7 41. b5d3 c3b2 42. d3c4
+e8e2 43. c4e2 c6a7 44. e2a6 b7c7 45. a6c8 d5e6 46. c2c4 c7c6 47. a4a5 b8b5 48. a5a4
+c6b6 49. c8e6 b2b1q 50. c4b5 a7c6 51. e6d7 b1h1 52. d7c8q h8g7 53. c8b7 g7h8
+54. a4b3 c6d8 55. b7d5 c5d4 56. d5a8 h1g2 57. a8b7 g2g7 58. b3b2 g7g3 59. b7c8q
+g3g5 60. b2a1 h8g7 61. a1b1 g7f6 62. c8e6 d8b7 63. b1c2 b7d6 64. e6d7 f3f2 65. d7e8q
+d4d3 66. c2d3 f6g7 67. e8f7 g5g2 68. d3e2 g7a1 69. e2d1 f2f1q 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v1"]
+[Result "1/2-1/2"]
+
+1. g2g4 g7g5 2. a2a4 e7e6 3. h2h3 d8e7 4. a1a3 h7h6 5. h3h4 e7f6 6. a3f3 f6e5
+7. f3f4 e5e2 8. g1e2 f8e7 9. f2f3 e8d8 10. f4f6 c7c5 11. f6h6 g8f6 12. h6h5
+b8c6 13. h1g1 f6e8 14. c2c3 e8f6 15. b1a3 c6d4 16. a3b1 b7b5 17. f1g2 h8h7 18. a4b5
+h7g7 19. b2b3 d4f5 20. e1f2 c5c4 21. g2h3 f5h4 22. g1e1 f6d5 23. b5b6 d5e3 24. f2g3
+h4f3 25. e2g1 f3d4 26. d1f3 e3g4 27. f3g4 d4f5 28. g3f2 d7d6 29. g4h4 c8d7 30. h5h8
+d7e8 31. b3b4 f5g3 32. h3e6 g3e2 33. f2e2 f7e6 34. h4h5 a8c8 35. g1h3 c8c5 36. d2d4
+g7h7 37. h5f7 a7b6 38. e1h1 d8d7 39. c1f4 b6b5 40. f7f5 d6d5 41. f4e3 d7c7 42. h1g1
+c7b7 43. e3f4 e7f6 44. h8e8 h7h6 45. f5g6 b7c6 46. f4g3 c6b7 47. e8d8 f6d4 48. g6f7
+b7a6 49. g3f4 c5c7 50. h3f2 c7e7 51. f7g6 e7a7 52. g1g4 d4e3 53. g6e8 e3f4 54. f2d1
+f4d6 55. e2f3 a7e7 56. g4e4 e7f7 57. f3e3 h6h4 58. e8b5 a6a7 59. b5e8 f7f5 60. e8g6
+g5g4 61. g6g5 d6e5 62. d8g8 e5c3 63. b1a3 c3d2 64. e3d4 f5f1 65. g5g6 h4h2 66. g6g4
+a7b6 67. e4e6 b6a7 68. g8a8 a7a8 69. g4g6 d2g5 70. d4d5 f1f5 71. d5d4 g5f6 72. d4c4
+f6b2 73. e6d6 h2h8 74. g6g8 a8b7 75. g8g3 f5f2 76. d6c6 f2f4 77. c4b5 h8c8 78. g3g8
+f4e4 79. c6c1 c8a8 80. g8g2 b2f6 81. g2g6 a8d8 82. c1c4 d8d7 83. g6h7 f6h4 84. d1e3
+e4c4 85. h7f5 b7a7 86. f5f4 d7f7 87. f4b8 a7b8 88. e3c4 f7e7 89. a3b1 e7e8 90. c4b2
+e8g8 91. b1a3 g8g4 92. b2c4 g4g7 93. c4a5 h4g5 94. a5b3 g5f6 95. b3d4 g7g5 96. b5c4
+g5c5 97. c4d3 b8a8 98. d3e2 a8b8 99. e2f1 c5f5 100. f1g1 f5d5 101. d4e2 b8c8
+102. g1f1 c8b8 103. a3b1 d5d8 104. e2g3 f6g7 105. g3f5 d8d7 106. f1g2 g7f6 107. f5e3
+d7d1 108. e3c2 d1e1 109. g2f3 f6h8 110. c2a1 e1e4 111. f3f2 e4e8 112. b1d2 b8c8
+113. f2f3 h8e5 114. d2b1 e5f6 115. f3g2 f6g5 116. g2g1 e8e7 117. g1h2 e7e6 118. a1b3
+e6e3 119. b1c3 c8d8 120. b3a1 e3d3 121. h2h1 d3d2 122. c3b1 d2e2 123. b4b5 e2d2
+124. a1b3 g5f4 125. b1c3 d2b2 126. c3d1 f4h2 127. b3d2 d8c8 128. h1g2 c8b7 129. d1c3
+h2b8 130. c3a4 b2b4 131. a4c3 b4a4 132. d2c4 b8a7 133. g2h1 a7d4 134. c4e3 a4b4
+135. c3a2 b4c4 136. e3f5 d4f6 137. f5d6 b7b8 138. a2c3 f6h8 139. c3e2 c4d4 140. e2g3
+h8g7 141. b5b6 d4f4 142. d6c4 g7c3 143. c4a3 f4e4 144. a3c4 c3f6 145. g3f5 e4e6
+146. f5d6 f6c3 147. c4e3 e6h6 148. h1g1 c3f6 149. g1f1 h6h5 150. e3d5 h5h1 1/2-1/2
+
+[Event "Eval Cycle 1 Game 1"]
+[White "challenger v5"]
+[Black "champion v0"]
+[Result "1/2-1/2"]
+
+1. e2e3 h7h5 2. a2a3 a7a6 3. f2f4 h8h7 4. d1f3 g8f6 5. f1d3 h7h8 6. f3h5 f6h7
+7. h5g5 d7d6 8. d3e2 c8d7 9. e2f3 a8a7 10. g5a5 b7b5 11. e1d1 e7e6 12. f3d5
+h8g8 13. a5b6 d8g5 14. g1h3 g5g4 15. d1e1 f7f5 16. c2c4 a7b7 17. d5f3 g4h4 18. h3f2
+b7a7 19. b2b4 h4g5 20. h2h3 h7f6 21. b6c7 a7a8 22. c7d8q e8d8 23. f3d5 d8c8
+24. e1d1 d7e8 25. d1c2 f6d7 26. h1h2 f8e7 27. h3h4 d7f8 28. c2d3 g5g6 29. d5a8
+a6a5 30. d3d4 a5b4 31. f2g4 f5g4 32. b1c3 b8c6 33. a8c6 e8d7 34. c3a4 c8b8 35. a3b4
+g6h6 36. a1b1 g7g6 37. g2g3 g8g7 38. h2f2 e6e5 39. d4c3 g7g8 40. c6f3 g4f3 41. b1a1
+h6h7 42. c3d3 e7f6 43. d3c2 d7e8 44. a1b1 b8c7 45. a4b2 c7b8 46. f2g2 h7d7 47. c4c5
+b8b7 48. c2b3 d7c6 49. b2a4 f6g7 50. b3c2 c6d5 51. b1b2 e8f7 52. g2h2 g7h8 53. h4h5
+d5d2 54. h2d2 b7c8 55. c5c6 c8b8 56. a4c3 h8g7 57. d2h2 f8d7 58. h2d2 g6g5 59. e3e4
+g5g4 60. f4f5 f7d5 61. c3a4 g8d8 62. d2f2 g7f6 63. f2f1 d5c6 64. c2d3 d7b6 65. a4b6
+c6d5 66. b2g2 d8c8 67. g2b2 b8a7 68. e4d5 c8c3 69. d3e4 a7b6 70. b2e2 b6a7 71. c1g5
+c3c8 72. e2b2 c8f8 73. f1c1 f6h8 74. g5h6 f8b8 75. c1c6 b8a8 76. c6c7 a7a6 77. e4d3
+a8d8 78. b2e2 d8a8 79. h6e3 a8g8 80. e2c2 g8g7 81. c2e2 g7f7 82. e3g1 f7g7 83. f5f6
+g7d7 84. c7c8q d7f7 85. c8c1 f7h7 86. g1a7 e5e4 87. d3c2 e4e3 88. e2h2 a6b7
+89. h5h6 h7e7 90. c2c3 e7c7 91. c3d4 e3e2 92. d4e4 c7c5 93. a7b8q b7b8 94. e4f4
+c5c6 95. c1c4 c6c7 96. c4c7 h8g7 97. f4e3 e2e1n 98. c7c5 g7h6 99. e3f2 h6f4
+100. c5c1 f4d2 101. c1e1 d2c1q 102. h2g2 c1g5 103. e1d1 g5f4 104. g2g1 b8c7
+105. f6f7 f4g5 106. g1f1 c7d8 107. d1d2 d8d7 108. d2c2 g5h4 109. f7f8n d7e7
+110. c2c8 h4g5 111. f8d7 g5f4 112. c8c1 e7d8 113. c1d1 d8e7 114. d7b8q e7d8
+115. b8c6 d8e8 116. f1g1 f4c1 117. d1d3 c1g5 118. g1a1 g5c1 119. f2f1 f3f2 120. d3a3
+c1e3 121. a1a2 e3h6 122. a3b3 h6g5 123. a2a6 g5e3 124. a6a1 e3f4 125. b3c3 f4h6
+126. c3c4 b5c4 127. f1g2 h6d2 128. a1a4 f2f1q 129. g2f1 c4c3 130. a4a5 d2h6
+131. a5a3 h6f8 132. f1f2 e8f7 133. f2e1 f7g7 134. c6d8 g7h6 135. a3a5 f8g7 136. b4b5
+h6g6 137. e1e2 g7d4 138. d8c6 g6g7 139. a5a6 g7g8 140. a6a7 d4f6 141. c6d8 f6g7
+142. a7e7 g8h8 143. d8e6 c3c2 144. e7c7 c2c1r 145. c7d7 g7b2 146. e6c7 c1c7
+147. d7d8q h8h7 148. e2d1 c7b7 149. d1e2 h7g7 150. d8d6 b7b8 1/2-1/2
+
+[Event "Eval Cycle 1 Game 2"]
+[White "champion v0"]
+[Black "challenger v5"]
+[Result "1/2-1/2"]
+
+1. b1c3 g8f6 2. f2f3 a7a5 3. d2d3 b8a6 4. b2b4 a6b8 5. g1h3 a5a4 6. d1d2 e7e6
+7. c1a3 d7d5 8. h3f2 b8d7 9. a3b2 d5d4 10. h1g1 h7h6 11. h2h3 g7g5 12. c3e4
+d7b8 13. e4g5 d8d6 14. g2g3 f6d7 15. d2f4 b8a6 16. b4b5 e8e7 17. e1d1 a8a7 18. a1b1
+d7c5 19. a2a3 h8h7 20. g1g2 c5d7 21. g5h7 d6b6 22. g2h2 f7f6 23. f4d6 e7e8 24. b1c1
+f8g7 25. e2e4 d4e3 26. d6e7 e8e7 27. f2e4 c7c5 28. f3f4 c5c4 29. c1b1 a6b8 30. h7f8q
+b6c7 31. h2d2 c7c5 32. f1g2 c5h5 33. d2e2 f6f5 34. b2d4 g7d4 35. f8g6 h5g6 36. b5b6
+d7f6 37. b1c1 f6d5 38. h3h4 d4c3 39. d3c4 g6g4 40. e4d6 c3f6 41. g2d5 a7a5 42. c2c3
+g4f3 43. c1c2 f3f1 44. e2e1 f6h4 45. d6b7 f1g2 46. e1h1 a5d5 47. c4d5 g2f3 48. d1c1
+h6h5 49. c2g2 f3d1 50. h1d1 c8d7 51. b7d6 h4g5 52. g2b2 b8c6 53. d1g1 c6e5 54. b2b4
+e5g4 55. d5e6 g4f2 56. b4b2 e3e2 57. d6e8 e7d8 58. e8g7 g5f6 59. b6b7 f2h3 60. b2a2
+f6c3 61. g7e8q d7e8 62. g3g4 c3g7 63. b7b8q d8e7 64. b8c8 e7f8 65. e6e7 f8g8
+66. c1d2 h3f2 67. a2a1 e2e1b 68. d2e3 g7d4 69. e3f3 e1a5 70. g4g5 g8h7 71. a1f1
+d4e5 72. f3f2 e5c7 73. c8a6 e8d7 74. a6g6 h7h8 75. g6d6 a5b4 76. d6d3 c7d8 77. d3e3
+d7e6 78. e3h3 b4d2 79. h3h5 h8g8 80. h5h3 d2e1q 81. f2e3 e1g3 82. g1g3 d8a5
+83. f1f3 e6d5 84. h3h5 d5a2 85. h5f7 a2f7 86. g3h3 a5d2 87. e3e2 f7e8 88. e2f2
+e8h5 89. h3h5 d2f4 90. h5h6 f4g3 91. f3g3 f5f4 92. g3b3 g8g7 93. b3g3 f4g3 94. f2e1
+g7g8 95. h6b6 g3g2 96. b6b7 g8h8 97. b7c7 g2g1q 98. e1e2 g1d4 99. c7b7 d4a7
+100. b7c7 a7g1 101. e7e8n g1a1 102. e8d6 a1b1 103. c7a7 b1h7 104. a7h7 h8g8
+105. h7g7 g8g7 106. d6b7 g7h8 107. e2d2 h8g8 108. b7c5 g8g7 109. c5d7 g7h8 110. d7b8q
+h8g8 111. b8a6 g8f8 112. d2e3 f8g8 113. e3d2 g8f8 114. a6b4 f8e8 115. d2d1 e8f7
+116. d1e1 f7g6 117. e1e2 g6h5 118. e2d2 h5h4 119. b4d5 h4g5 120. d2d1 g5g6 121. d5b6
+g6f6 122. b6c4 f6e7 123. d1d2 e7f8 124. d2e1 f8f7 125. c4a5 f7e8 126. e1f2 e8f8
+127. a5b3 f8e7 128. b3a1 e7f7 129. f2e1 f7g7 130. a1c2 g7h8 131. e1f1 h8g7 132. f1e2
+g7g8 133. e2d1 g8g7 134. c2a1 g7f7 135. a1c2 f7g6 136. d1e1 g6f6 137. c2d4 f6g6
+138. d4f5 g6f6 139. f5g3 f6e6 140. e1f2 e6f6 141. g3f1 f6e6 142. f2e2 e6d6 143. e2d1
+d6e7 144. d1d2 e7e6 145. d2d1 e6f5 146. d1e1 f5g5 147. f1g3 g5h4 148. e1f1 h4g3
+149. f1g1 g3h4 150. g1f2 h4g5 1/2-1/2
+
