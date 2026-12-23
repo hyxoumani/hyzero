@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "last_reviewed_sha": "bde4f9be00d1c59b648a4f3c8e59d63c9121d99c",
+  "last_reviewed_short": "bde4f9b",
+  "last_reviewed_ref": "claude/modest-rubin-olb5gn",
+  "reviewed_at": "2026-12-23T16:15:00Z",
+  "focus": "bugs",
+  "history": [
+    {
+      "reviewed_at": "2026-12-23T16:15:00Z",
+      "range": "aff97fb..bde4f9b",
+      "scope": "elo-promotion / per-opponent elo ladder feature cluster",
+      "verdict": "clean",
+      "findings": 0,
+      "notes": "Reviewed src/selfplay/elo.rs, src/selfplay/pool.rs (archive enumeration), src/selfplay/evaluation.rs (per-opponent ladder loop, bootstrap, promotion gate, candidate_elo accumulation), src/bin/selfplay.rs (env vars + opponent inference server plumbing), and scripts/run_baseline.sh (candidate_elo extraction, score formula). No demonstrable correctness bugs. Several non-bugs considered and dismissed: cooldown redundant OR clause, candidate_elo per-cycle reset (intentional), opponents pinned at initial elo (intentional), env-var parse errors silent (codebase convention), champion_backend field unused but pre-existing on base, best_v1.pt vs best_v001.pt parse collision not reachable in practice."
+    }
+  ]
+}
